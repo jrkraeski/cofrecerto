@@ -12,7 +12,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cofre Certo: plantilla de finanzas para toda la casa</title>
-  <!-- Quitar la línea de abajo cuando exista el checkout en español -->
   <meta name="description" content="Junta ingresos, cuentas fijas y compras a meses o en cuotas, y mira cómo va a cerrar cada mes. Plantilla para Excel y Google Sheets. US$ 7, pago único.">
   <meta property="og:title" content="Cofre Certo: plantilla de finanzas para toda la casa">
   <meta property="og:description" content="Mira cuánto de tu próximo sueldo ya está comprometido. Para Excel y Google Sheets. US$ 7, pago único.">
@@ -23,24 +22,31 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#123F2D">
   <link rel="canonical" href="https://cofrecerto.com.br/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://cofrecerto.com.br/">
+  <link rel="alternate" hreflang="es" href="https://cofrecerto.com.br/es/">
+  <link rel="alternate" hreflang="en" href="https://cofrecerto.com.br/en/">
+  <link rel="alternate" hreflang="x-default" href="https://cofrecerto.com.br/en/">
   <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../site.css?v=2">
 </head>
 <body>
 <a class="pular" href="#contenido">Ir al contenido</a>
+
+<nav class="idiomas" aria-label="Idioma"><ul class="faixa"><li><a href="../" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="./" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li></ul></nav>
+<script src="../idioma.js" data-raiz="../"></script>
 
 <header class="topo">
   <div class="faixa">
     <a href="#" aria-label="Cofre Certo, inicio"><img src="../imagens/logo_dark.png" alt="Cofre Certo"></a>
     <nav aria-label="Principal">
+      <a href="#para-tu-pais">Para tu país</a>
       <a href="#por-dentro">Por dentro</a>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#preguntas">Preguntas</a>
-      <a href="../" lang="pt-BR">Português</a>
     </nav>
     <a class="botao ipe menor" href="#paquete" data-compra="topo">Ver precio</a>
   </div>
@@ -51,7 +57,7 @@
   <div class="faixa">
     <div>
       <h1>¿Cuánto de tu próximo sueldo ya está gastado?</h1>
-      <p>Cofre Certo es una plantilla que junta ingresos, cuentas fijas y compras a meses o en cuotas, y muestra cómo va a cerrar cada mes, hasta diciembre.</p>
+      <p>Cofre Certo es una plantilla hecha para América Latina. Junta ingresos, cuentas fijas y compras a meses o en cuotas, y muestra cómo va a cerrar cada mes, hasta diciembre.</p>
       <div class="acoes">
         <a class="botao ipe" href="#paquete" data-compra="abertura">Ver precio: US$ 7</a>
         <a class="ligacao" href="#por-dentro">Ver la plantilla por dentro</a>
@@ -66,6 +72,22 @@
       <div class="cofre" id="cofre" role="img" aria-label="Doce meses con el monto de las cuotas de cada uno"></div>
       <p class="resposta" id="resposta" aria-live="polite"></p>
     </div>
+  </div>
+</section>
+
+<section class="local espaco" id="para-tu-pais">
+  <div class="faixa">
+    <div><h2>Hecha para cómo se maneja el dinero en América Latina</h2>
+    <p>Es una edición propia, no solo una traducción. Cambiamos lo que aquí funciona distinto.</p></div>
+    <dl>
+      <div><dt>Tu sueldo</dt><dd>Por semana, cada 14 días, por quincena o por mes. Escribes cada pago y la plantilla calcula el mes.</dd></div>
+      <div><dt>Tu tarjeta</dt><dd>Meses sin intereses o cuotas, según el día de corte. Cada pago cae en el estado de cuenta correcto.</dd></div>
+      <div><dt>Aguinaldo</dt><dd>Aguinaldo, prima y bonos tienen su propia línea, para planearlos antes de que lleguen.</dd></div>
+      <div><dt>Tu moneda</dt><dd>Eliges la tuya entre 16, del peso mexicano al sol, el quetzal o el guaraní. El símbolo aparece en toda la plantilla, y sin centavos donde no se usan.</dd></div>
+      <div><dt>La casa en pareja</dt><dd>Según el ingreso de cada uno, en partes iguales o todo junto, sin nada que ajustar.</dd></div>
+      <div><dt>Tu país</dt><dd>Se puede usar en cualquier país de la región. La familia de ejemplo usa pesos mexicanos.</dd></div>
+    </dl>
+    <p class="nota">Para entender cómo se llevan las cuentas en la región consultamos encuestas públicas: <a href="https://www.inegi.org.mx/contenidos/saladeprensa/boletines/2025/enif/ENIF2024_CP.pdf" target="_blank" rel="noopener">INEGI y CNBV en México</a>, <a href="https://www.cmfchile.cl/portal/estadisticas/626/articles-76205_doc_pdf.pdf" target="_blank" rel="noopener">CMF y CAF en Chile</a> y <a href="https://www.bcra.gob.ar/encuesta-de-medicion-de-capacidades-financieras/" target="_blank" rel="noopener">BCRA y CAF en Argentina</a>. Ninguna de ellas respalda ni tiene relación con Cofre Certo.</p>
   </div>
 </section>
 
@@ -174,7 +196,7 @@
     <h2>Antes de comprar</h2>
     <div>
       <details><summary>¿Necesito saber Excel?</summary><p>No. Llenas las celdas azules y lo demás se calcula. Las fórmulas están protegidas para que nadie las borre sin querer, y la protección no tiene contraseña, por si quieres cambiar algo.</p></details>
-      <details><summary>¿Sirve para mi país y mi moneda?</summary><p>Sí. Los montos aparecen sin símbolo, así que anotas en pesos, soles, quetzales o dólares. Usa siempre la misma moneda. El ejemplo del paquete usa montos en pesos mexicanos.</p></details>
+      <details><summary>¿Sirve para mi país y mi moneda?</summary><p>Sí. En la configuración eliges tu moneda entre 16 de la región, incluido el dólar, o dejas los montos sin símbolo. En Google Sheets, el símbolo aparece en las celdas después de instalar las automatizaciones incluidas. La plantilla no convierte montos: usa siempre la misma moneda. El ejemplo del paquete usa montos en pesos mexicanos.</p></details>
       <details><summary>¿Funciona en el celular?</summary><p>Para anotar gastos, sí: con Google Sheets creas un formulario y dejas el acceso en la pantalla de inicio. Para configurar y ver el Panel completo, usa una computadora.</p></details>
       <details><summary>¿Tengo que pagar Excel?</summary><p>No. Google Sheets es gratis y abre el mismo archivo. Si prefieres Excel, usa la versión para computadora, de 2013 en adelante.</p></details>
       <details><summary>¿Se conecta con mi banco?</summary><p>No. Es una plantilla, no una app. Tú anotas los gastos y, a cambio, nadie tiene acceso a tu cuenta.</p></details>

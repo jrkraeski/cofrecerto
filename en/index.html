@@ -22,12 +22,16 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#123F2D">
   <link rel="canonical" href="https://cofrecerto.com.br/en/">
+  <link rel="alternate" hreflang="pt-BR" href="https://cofrecerto.com.br/">
+  <link rel="alternate" hreflang="es" href="https://cofrecerto.com.br/es/">
+  <link rel="alternate" hreflang="en" href="https://cofrecerto.com.br/en/">
+  <link rel="alternate" hreflang="x-default" href="https://cofrecerto.com.br/en/">
   <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css">
+  <link rel="stylesheet" href="../site.css?v=2">
   <style>
     .compras .pagamento{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:4px}
     .compras label{display:block;font-size:1.06rem}
@@ -38,14 +42,17 @@
 <body>
 <a class="pular" href="#content">Skip to content</a>
 
+<nav class="idiomas" aria-label="Language"><ul class="faixa"><li><a href="../" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="./" lang="en" hreflang="en" aria-current="true">English</a></li></ul></nav>
+<script src="../idioma.js" data-raiz="../"></script>
+
 <header class="topo">
   <div class="faixa">
     <a href="#" aria-label="Cofre Certo, home"><img src="../imagens/logo_dark.png" alt="Cofre Certo"></a>
     <nav aria-label="Main">
+      <a href="#made-for-you">Made for the US</a>
       <a href="#inside">Look inside</a>
       <a href="#how-it-works">How it works</a>
       <a href="#questions">Questions</a>
-      <a href="../es/" lang="es">Español</a>
     </nav>
     <a class="botao ipe menor" href="#package" data-compra="topo">See price</a>
   </div>
@@ -56,7 +63,7 @@
   <div class="faixa">
     <div>
       <h1>Some months bring an extra paycheck. Do you know which ones?</h1>
-      <p>Cofre Certo is a spreadsheet that puts your paychecks, bills, card debt and mortgage in one place, and shows how each month will end, all the way to December.</p>
+      <p>Cofre Certo is a spreadsheet made for US households. It puts your paychecks, bills, card debt and mortgage in one place and shows how each month will end, all the way to December.</p>
       <div class="acoes">
         <a class="botao ipe" href="#package" data-compra="abertura">See price: $7</a>
         <a class="ligacao" href="#inside">Look inside the spreadsheet</a>
@@ -74,6 +81,22 @@
       <div class="cofre" id="cofre" role="img" aria-label="Twelve months with the number of paychecks in each"></div>
       <p class="resposta" id="resposta" aria-live="polite"></p>
     </div>
+  </div>
+</section>
+
+<section class="local espaco" id="made-for-you">
+  <div class="faixa">
+    <div><h2>Made for how money works in the US</h2>
+    <p>This is its own edition, not just a translation. We changed the parts that work differently here.</p></div>
+    <dl>
+      <div><dt>Paychecks</dt><dd>Enter the amount per paycheck. Weekly and every-two-weeks pay is counted by date, so extra-paycheck months show up on their own.</dd></div>
+      <div><dt>Card debt</dt><dd>Rates go in as APR, the way your statement shows them. Old balances stay apart from new purchases.</dd></div>
+      <div><dt>Your home</dt><dd>Principal, interest, property taxes, insurance, PMI and HOA, added up in one monthly cost.</dd></div>
+      <div><dt>Tax refund</dt><dd>It has its own income line, so you can see where it went.</dd></div>
+      <div><dt>Dates and dollars</dt><dd>Month first, dollar amounts, and letter-size pages when you print.</dd></div>
+      <div><dt>When it gets hard</dt><dd>Points you to free help: HUD-approved housing counselors and your official free credit reports.</dd></div>
+    </dl>
+    <p class="nota">We checked the facts behind this edition with US public sources: <a href="https://www.bls.gov/ces/publications/length-pay-period.htm" target="_blank" rel="noopener">Bureau of Labor Statistics on pay periods</a>, <a href="https://www.federalreserve.gov/releases/g19/current/" target="_blank" rel="noopener">Federal Reserve on card rates</a> and <a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" target="_blank" rel="noopener">Consumer Financial Protection Bureau on PMI</a>. None of them endorses or is connected to Cofre Certo.</p>
   </div>
 </section>
 

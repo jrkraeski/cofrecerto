@@ -22,15 +22,22 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="theme-color" content="#123F2D">
   <link rel="canonical" href="https://cofrecerto.com.br">
+  <link rel="alternate" hreflang="pt-BR" href="https://cofrecerto.com.br/">
+  <link rel="alternate" hreflang="es" href="https://cofrecerto.com.br/es/">
+  <link rel="alternate" hreflang="en" href="https://cofrecerto.com.br/en/">
+  <link rel="alternate" hreflang="x-default" href="https://cofrecerto.com.br/en/">
   <link rel="icon" type="image/svg+xml" href="marca/simbolo.svg">
   <link rel="icon" type="image/png" href="imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="site.css">
+  <link rel="stylesheet" href="site.css?v=2">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<nav class="idiomas" aria-label="Idioma"><ul class="faixa"><li><a href="./" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português</a></li><li><a href="es/" lang="es" hreflang="es">Español</a></li><li><a href="en/" lang="en" hreflang="en">English</a></li></ul></nav>
+<script src="idioma.js" data-raiz="./"></script>
 
 <header class="topo">
   <div class="faixa">
@@ -39,7 +46,7 @@
       <a href="#funcionalidades">Por dentro</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#faq">Perguntas</a>
-      <a href="exterior/">Moro fora do Brasil</a>
+      <a href="exterior/">Brasileiros no exterior</a>
     </nav>
     <a class="botao ipe menor" href="https://pay.hotmart.com/I105294110E" data-compra="topo">Comprar por R$ 35</a>
   </div>
@@ -56,7 +63,7 @@
         <a class="ligacao" href="#funcionalidades">Ver a planilha por dentro</a>
       </div>
       <p class="miudo">Para Excel e Google Planilhas. Pagamento único, 7 dias para pedir o dinheiro de volta.</p>
-      <p class="miudo">Mora fora do Brasil? <a class="ligacao" href="exterior/">Conheça a edição exterior</a></p>
+      <p class="miudo">É do Brasil e mora fora? <a class="ligacao" href="exterior/">Conheça a edição exterior</a></p>
     </div>
     <div>
       <fieldset class="compras">
@@ -153,7 +160,7 @@
 <section class="edicoes espaco" id="edicoes">
   <div class="faixa">
     <h2>Onde você mora hoje?</h2>
-    <p>São duas planilhas, cada uma pensada para uma rotina. Escolha a sua.</p>
+    <p>São quatro planilhas, cada uma pensada para uma rotina. Escolha a sua.</p>
     <div class="escolha">
       <div>
         <h3>Moro no Brasil</h3>
@@ -162,10 +169,22 @@
         <a class="botao" href="#pacote">Ver o que vem no pacote</a>
       </div>
       <div class="fora">
-        <h3>Moro fora do Brasil</h3>
+        <h3>Sou do Brasil e moro fora</h3>
         <p>O mês na moeda do seu país, em português. Cada envio para a família mostra o câmbio que você pagou de verdade.</p>
         <p class="valor">US$ 7</p>
         <a class="botao ipe" href="exterior/">Conhecer a edição exterior</a>
+      </div>
+      <div class="fora" lang="es">
+        <h3>Vivo en América Latina</h3>
+        <p>En español, con pago por quincena, meses sin intereses o cuotas, día de corte y aguinaldo.</p>
+        <p class="valor">US$ 7</p>
+        <a class="botao ipe" href="es/" hreflang="es">Ver la edición en español</a>
+      </div>
+      <div lang="en">
+        <h3>I live in the United States</h3>
+        <p>In English, with biweekly paychecks, card debt by APR, and your mortgage with taxes, insurance and PMI.</p>
+        <p class="valor">$7</p>
+        <a class="botao" href="en/" hreflang="en">See the US edition</a>
       </div>
     </div>
   </div>
@@ -211,7 +230,7 @@
   <div class="faixa">
     <div><img src="imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
     <ul>
-      <li><a href="exterior/">Mora fora do Brasil? Veja a edição exterior</a></li>
+      <li><a href="exterior/">É do Brasil e mora fora? Veja a edição exterior</a></li>
       <li><a href="es/" lang="es" hreflang="es">Versión en español</a></li>
       <li><a href="en/" lang="en" hreflang="en">English version</a></li>
       <li><a href="feedback.html">Já comprou? Conte como foi</a></li>
