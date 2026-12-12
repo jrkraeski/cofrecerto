@@ -13,7 +13,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cofre Certo: plantilla de finanzas para toda la casa</title>
   <!-- Quitar la línea de abajo cuando exista el checkout en español -->
-  <meta name="robots" content="noindex">
   <meta name="description" content="Junta ingresos, cuentas fijas y compras a meses o en cuotas, y mira cómo va a cerrar cada mes. Plantilla para Excel y Google Sheets. US$ 7, pago único.">
   <meta property="og:title" content="Cofre Certo: plantilla de finanzas para toda la casa">
   <meta property="og:description" content="Mira cuánto de tu próximo sueldo ya está comprometido. Para Excel y Google Sheets. US$ 7, pago único.">
@@ -200,8 +199,8 @@
 
 <script>
   // Pega aquí el enlace de pago de Hotmart de la edición en español. Al llenarlo, todos los botones venden.
-  // Vacío, la página muestra "Muy pronto". Al llenarlo, quita también la línea "noindex" de arriba.
-  const CHECKOUT_ES = "";
+  // Vacío, la página muestra "Muy pronto".
+  const CHECKOUT_ES = "https://pay.hotmart.com/F108929843W";
   if (CHECKOUT_ES) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_ES; a.textContent = "Comprar por US$ 7"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "latam" })));
 
