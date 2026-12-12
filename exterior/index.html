@@ -12,8 +12,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cofre Certo Exterior: planilha para brasileiros que moram fora</title>
-  <!-- Remova a linha abaixo quando o checkout do exterior existir -->
-  <meta name="robots" content="noindex">
   <meta name="description" content="Organize o dinheiro na moeda onde você mora e acompanhe o que manda para o Brasil. Em português, para Excel e Google Planilhas.">
   <meta property="og:title" content="Cofre Certo Exterior: para brasileiros que moram fora">
   <meta property="og:description" content="O mês na moeda onde você mora e o câmbio real do que você manda para o Brasil.">
@@ -157,8 +155,7 @@
 
 <script>
   // Cole aqui o link de pagamento da edição exterior, criado na Hotmart. Com ele preenchido, todos os botões passam a vender.
-  // Vazio, a página mostra "Em breve". Ao preencher, apague também a linha "noindex" no topo deste arquivo.
-  const CHECKOUT_EXTERIOR = "";
+  const CHECKOUT_EXTERIOR = "https://pay.hotmart.com/X108929111W";
 
   if (CHECKOUT_EXTERIOR) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_EXTERIOR; a.textContent = "Comprar por US$\u00a07"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "exterior" })));
