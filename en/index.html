@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-429QSDNZQE"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-429QSDNZQE');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cofre Certo: a household budget spreadsheet</title>
+  <!-- Tirar a linha abaixo quando existir o link de pagamento da edicao em ingles -->
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Paychecks, bills, card debt and your mortgage in one spreadsheet that shows how each month will end. For Excel and Google Sheets. $7, one-time payment.">
+  <meta property="og:title" content="Cofre Certo: a household budget spreadsheet">
+  <meta property="og:description" content="Know how each month will end before it does. For Excel and Google Sheets. $7, one-time payment.">
+  <meta property="og:url" content="https://cofrecerto.com.br/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cofrecerto.com.br/marca/share-en.png">
+  <meta property="og:locale" content="en_US">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#123F2D">
+  <link rel="canonical" href="https://cofrecerto.com.br/en/">
+  <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
+  <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../site.css">
+  <style>
+    .compras .pagamento{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:4px}
+    .compras label{display:block;font-size:1.06rem}
+    .compras input,.compras select{width:100%;min-height:48px;margin-top:6px;border:2px solid #5E8873;border-radius:10px;background:var(--verde);color:#fff;font:600 1.05rem var(--texto);padding:6px 10px;color-scheme:dark}
+    @media(max-width:400px){.compras .pagamento{grid-template-columns:1fr}}
+  </style>
+</head>
+<body>
+<a class="pular" href="#content">Skip to content</a>
+
+<header class="topo">
+  <div class="faixa">
+    <a href="#" aria-label="Cofre Certo, home"><img src="../imagens/logo_dark.png" alt="Cofre Certo"></a>
+    <nav aria-label="Main">
+      <a href="#inside">Look inside</a>
+      <a href="#how-it-works">How it works</a>
+      <a href="#questions">Questions</a>
+      <a href="../es/" lang="es">Español</a>
+    </nav>
+    <a class="botao ipe menor" href="#package" data-compra="topo">See price</a>
+  </div>
+</header>
+
+<main id="content">
+<section class="abertura">
+  <div class="faixa">
+    <div>
+      <h1>Some months bring an extra paycheck. Do you know which ones?</h1>
+      <p>Cofre Certo is a spreadsheet that puts your paychecks, bills, card debt and mortgage in one place, and shows how each month will end, all the way to December.</p>
+      <div class="acoes">
+        <a class="botao ipe" href="#package" data-compra="abertura">See price: $7</a>
+        <a class="ligacao" href="#inside">Look inside the spreadsheet</a>
+      </div>
+      <p class="miudo">For Excel and Google Sheets. One-time payment, 15 days to ask for a refund.</p>
+    </div>
+    <div>
+      <fieldset class="compras">
+        <legend>Try it with your own payday.</legend>
+        <div class="pagamento">
+          <label>Your next payday<input type="date" id="dia"></label>
+          <label>You are paid<select id="freq"><option value="14">Every 2 weeks</option><option value="7">Every week</option></select></label>
+        </div>
+      </fieldset>
+      <div class="cofre" id="cofre" role="img" aria-label="Twelve months with the number of paychecks in each"></div>
+      <p class="resposta" id="resposta" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section class="dentro espaco" id="inside">
+  <div class="faixa">
+    <h2>One screen answers the whole month</h2>
+    <p>What came in, what went out, what is still due and how much carries over. You pick the month, and the spreadsheet tells you in plain English what needs attention.</p>
+    <figure>
+      <a class="tela" href="../imagens/en-dashboard.webp" target="_blank" rel="noopener" aria-label="Open the Dashboard image in full size"><img src="../imagens/en-dashboard.webp" alt="Monthly dashboard with income, spending, balance, unpaid bills and alerts about limits and debts"></a>
+      <figcaption>The Dashboard, with the made-up family that comes in the package. Tap the image to enlarge it.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="espaco">
+  <div class="faixa">
+    <h2>The questions that keep you up at night</h2>
+    <div class="casos">
+      <article class="caso">
+        <div><h3>What does my house really cost me?</h3>
+        <p>Add up the loan, taxes, insurance, PMI and HOA. See what happens if taxes and insurance go up, how much interest a little extra each month saves, and when you may be able to ask to drop PMI. Made for fixed-rate loans.</p></div>
+        <a class="tela cabe" href="../imagens/en-mortgage.webp" target="_blank" rel="noopener" aria-label="Open the Mortgage image in full size"><img src="../imagens/en-mortgage.webp" alt="Mortgage tab with the full monthly cost, payoff date, interest saved and PMI date" loading="lazy"></a>
+      </article>
+      <article class="caso">
+        <div><h3>Which debt do I pay first?</h3>
+        <p>Enter each balance with its APR. Compare snowball, the smallest debt first, with avalanche, the highest rate first, and see the month you could be done. It also warns you when a payment does not even cover the interest.</p></div>
+        <a class="tela baixa" href="../imagens/en-debts.webp" target="_blank" rel="noopener" aria-label="Open the Debt Payoff image in full size"><img src="../imagens/en-debts.webp" alt="Debt Payoff tab with APR, monthly interest, payoff order and estimated payoff date" loading="lazy"></a>
+      </article>
+      <article class="caso">
+        <div><h3>Who pays what when one of us earns more?</h3>
+        <p>You choose: by income, in equal shares or all together. At the end of the month you see who owes whom.</p></div>
+        <a class="tela baixa" href="../imagens/en-split.webp" target="_blank" rel="noopener" aria-label="Open the Split Bills image in full size"><img src="../imagens/en-split.webp" alt="Split Bills tab with the share of each person and the amount to settle" loading="lazy"></a>
+      </article>
+    </div>
+    <div class="tambem">
+      <h3>And the rest of your money, in the same file</h3>
+      <dl>
+        <div><dt>Paychecks as they come</dt><dd>Weekly, every two weeks, twice a month or monthly. Extra-paycheck months are counted for you.</dd></div>
+        <div><dt>Fixed bills</dt><dd>Enter them once and they repeat all year.</dd></div>
+        <div><dt>Credit cards</dt><dd>Each purchase lands on the right bill, including monthly payment plans.</dd></div>
+        <div><dt>Budget</dt><dd>A limit for each category and how much you have left.</dd></div>
+        <div><dt>Emergency fund</dt><dd>How much to save, based on what you actually spend.</dd></div>
+        <div><dt>Goals</dt><dd>How much to set aside each month to get there on time.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<section class="passos-area espaco" id="how-it-works">
+  <div class="faixa">
+    <h2>From download to your first month in order</h2>
+    <ol class="passos">
+      <li><h3>Describe your household</h3><p>Each person's take-home pay, the bills that repeat, your cards and today's balance. It takes about 10 minutes, just once.</p></li>
+      <li><h3>Log what you spend</h3><p>On your computer or, with Google Sheets, in a phone form you create by following the guide.</p></li>
+      <li><h3>Check the Dashboard</h3><p>With the Google automations on, you also get an email when a month may end in the red.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="espaco" id="who-it-is-for">
+  <div class="faixa serve">
+    <div><h2>It is for you if</h2><ul>
+      <li>You get paid and the money is gone before you know where it went.</li>
+      <li>You carry a card balance and want a plan with an end date.</li>
+      <li>You own a home and want to see past the monthly payment.</li>
+      <li>You share a home and the bills never feel fair.</li></ul></div>
+    <div><h2>It is not for you if you want</h2><ul>
+      <li>An app linked to your bank that brings in spending on its own.</li>
+      <li>Investment tips or promises to make you rich.</li>
+      <li>To run the books of a business or file your taxes.</li>
+      <li>To log nothing. No spreadsheet helps without that.</li></ul></div>
+  </div>
+</section>
+
+<section class="origem espaco" id="who-made-it">
+  <div class="faixa">
+    <h2>Made by someone who has also stared at a card bill without understanding it</h2>
+    <div>
+      <p>The person behind Cofre Certo is from Brazil and spent much of their life earning little and working a lot. College, an MBA, a job, a layoff, starting over. At some point the problem was no longer earning more. It was not knowing what to do with the money already coming in.</p>
+      <p>That is where the spreadsheet came from. The name means "the right safe" in Portuguese. It was built with the help of artificial intelligence and reviewed by a person. We say so because you have the right to know what you are buying.</p>
+    </div>
+  </div>
+</section>
+
+<section class="oferta espaco" id="package">
+  <div class="faixa">
+    <div>
+      <h2>One purchase, no subscription</h2>
+      <p class="preco">$7</p>
+      <p>If it is not for you, ask for a refund on Hotmart within 15 days. No explanation needed.</p>
+      <a class="botao" data-compra="oferta" role="link" aria-disabled="true">Coming soon</a>
+      <p class="miudo">Payment is handled by Hotmart, which shows the final price and the payment methods available to you.</p>
+    </div>
+    <ul class="pacote">
+      <li><b>The blank spreadsheet</b>Ready to use in Excel and Google Sheets.</li>
+      <li><b>The same spreadsheet, filled in</b>A made-up family, so you can see how it looks.</li>
+      <li><b>Automations for Google Sheets</b>Phone form, low-balance alert, bill reminders and a monthly summary by email.</li>
+      <li><b>Quick guide</b>Step by step, from the first click to the automations.</li>
+      <li><b>Updates and support</b>Future versions at no extra cost. Questions through Hotmart or by email.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="perguntas espaco" id="questions">
+  <div class="faixa">
+    <h2>Before you buy</h2>
+    <div>
+      <details><summary>Do I need to know Excel?</summary><p>No. You fill in the blue cells and the rest is calculated. Formulas are locked so no one erases them by accident, and there is no password if you want to change something.</p></details>
+      <details><summary>I rent. Is it still useful?</summary><p>Yes. The Mortgage tab is optional and nothing else depends on it. Enter your rent as a fixed bill.</p></details>
+      <details><summary>Does it work for any mortgage?</summary><p>The payoff math is for fixed-rate loans. If your rate adjusts, the full monthly cost still works, but the payoff date does not. The PMI part is for conventional loans, not FHA.</p></details>
+      <details><summary>Does it work on my phone?</summary><p>To log spending, yes: with Google Sheets you create a form and add it to your home screen. To set it up and see the full Dashboard, use a computer.</p></details>
+      <details><summary>Do I have to pay for Excel?</summary><p>No. Google Sheets is free and opens the same file. If you prefer Excel, use the desktop version, 2013 or newer.</p></details>
+      <details><summary>Does it connect to my bank?</summary><p>No. It is a spreadsheet, not an app. You log your spending and, in return, no one has access to your account.</p></details>
+      <details><summary>Who can see my data?</summary><p>Only the people you choose. The file stays on your computer or in your Google Drive, and nothing is sent to us.</p></details>
+      <details><summary>Can I start in the middle of the year?</summary><p>Yes. Pick the month you are starting in and enter today's balance. There is no need to log the past.</p></details>
+      <details><summary>Is this financial advice?</summary><p>No. It helps you organize your money and learn. For decisions about debt, taxes or your home, talk to a qualified professional.</p></details>
+      <details><summary>How do I get help?</summary><p>Write to <a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a> or open a request on Hotmart.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="faixa">
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Everything in its place, and room to breathe.</p></div>
+    <ul>
+      <li><a href="../es/" lang="es">Versión en español</a></li>
+      <li><a href="../" lang="pt-BR">Versão em português</a></li>
+      <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
+    </ul>
+    <p>© 2026 Cofre Certo</p>
+  </div>
+</footer>
+
+<script>
+  // Cole aqui o link de pagamento da Hotmart da edicao em ingles. Vazio, a pagina mostra "Coming soon".
+  const CHECKOUT_EN = "";
+  if (CHECKOUT_EN) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_EN; a.textContent = "Buy for $7"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
+  document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "usa" })));
+
+  // Conta quantos pagamentos caem em cada um dos doze meses a partir do proximo pagamento
+  const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  const $ = id => document.getElementById(id), DIA = 864e5;
+  const hoje = new Date(), sexta = new Date(hoje.getFullYear(), hoje.getMonth(), hoje.getDate() + ((5 - hoje.getDay() + 7) % 7 || 7));
+  $("dia").value = [sexta.getFullYear(), String(sexta.getMonth() + 1).padStart(2, "0"), String(sexta.getDate()).padStart(2, "0")].join("-");
+  $("cofre").innerHTML = MONTHS.map(() => '<div class="porta"><span class="mes"></span><span class="valor"></span></div>').join("");
+
+  function draw() {
+    const [a, m, d] = $("dia").value.split("-").map(Number), passo = +$("freq").value;
+    if (!a || a < 2000 || !d) { $("resposta").textContent = "Pick a payday to see your year."; return; }
+    const base = Date.UTC(a, m - 1, d) / DIA, normal = passo === 7 ? 4 : 2, extras = [], rotulos = [];
+    [...$("cofre").children].forEach((p, i) => {
+      const ini = Date.UTC(a, m - 1 + i, 1) / DIA, fim = Date.UTC(a, m + i, 1) / DIA;
+      let n = 0; for (let x = ini; x < fim; x++) if ((((x - base) % passo) + passo) % passo === 0) n++;
+      const mes = MONTHS[(m - 1 + i) % 12], ano = a + Math.floor((m - 1 + i) / 12), extra = n > normal;
+      if (extra) extras.push(mes + " " + ano);
+      rotulos.push(mes + " " + n);
+      p.className = "porta" + (extra ? " tem cheia" : ""); p.style.setProperty("--n", extra ? 1 : 0);
+      p.firstChild.textContent = mes.slice(0, 3); p.lastChild.textContent = n + " checks";
+    });
+    const lista = extras.length > 1 ? extras.slice(0, -1).join(", ") + " and " + extras[extras.length - 1] : extras[0];
+    $("resposta").textContent = `${lista} ${extras.length > 1 ? "each bring" : "brings"} an extra paycheck. Decide now where it goes: the card, the emergency fund or the house.`;
+    $("cofre").setAttribute("aria-label", "Paychecks per month: " + rotulos.join(", "));
+  }
+  $("dia").addEventListener("input", draw); $("freq").addEventListener("change", draw);
+  draw();
+</script>
+</body>
+</html>
