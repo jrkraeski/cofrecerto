@@ -20,8 +20,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css">
+  <link rel="stylesheet" href="site.css">
   <link rel="stylesheet" href="styles.css">
 
   <style>
@@ -29,8 +30,6 @@
 
     #feedback-hero {
       background: var(--verde-noite);
-      background-image: radial-gradient(circle, rgba(82,183,136,.08) 1px, transparent 1px);
-      background-size: 28px 28px;
       padding: clamp(48px, 8vw, 80px) 0 clamp(40px, 6vw, 64px);
       text-align: center;
     }
@@ -190,6 +189,7 @@
       display: flex;
       gap: 6px;
       flex-direction: row-reverse;
+      justify-content: flex-end;
       margin-top: 4px;
     }
     .star-wrap input[type="radio"] {
@@ -317,31 +317,23 @@
   <!-- ═══════════════════════════════
        NAVBAR
   ═══════════════════════════════ -->
-  <nav id="navbar">
-    <div class="nav-inner">
-      <a href="index.html" class="logo" aria-label="Cofre Certo — página inicial">
-        <img src="imagens/logo.png" alt="Cofre Certo — Planilha Financeira Familiar" class="nav-logo">
-      </a>
-      <div class="nav-right">
-        <a href="index.html#como-funciona" class="nav-link">Como funciona</a>
-        <a href="index.html#funcionalidades" class="nav-link">Funcionalidades</a>
-        <a href="index.html#faq" class="nav-link">Perguntas</a>
-        <a href="https://pay.hotmart.com/I105294110E" class="btn btn-primary btn-sm" target="_blank" rel="noopener">
-          Comprar R$35,00
-          <i class="ti ti-arrow-right"></i>
-        </a>
-      </div>
-    </div>
-  </nav>
+  <header class="topo">
+  <div class="faixa">
+    <a href="index.html" aria-label="Cofre Certo, início"><img src="imagens/logo_dark.png" alt="Cofre Certo"></a>
+    <nav aria-label="Principal">
+      <a href="index.html#funcionalidades">Por dentro</a>
+      <a href="index.html#como-funciona">Como funciona</a>
+      <a href="index.html#faq">Perguntas</a>
+    </nav>
+    <a class="botao ipe menor" href="https://pay.hotmart.com/I105294110E" data-compra="topo">Comprar por R$ 35</a>
+  </div>
+</header>
 
   <!-- ═══════════════════════════════
        HERO
   ═══════════════════════════════ -->
   <section id="feedback-hero">
     <div class="container reveal">
-      <span class="pill hero-badge">
-        <i class="ti ti-star"></i> Avaliação de produto
-      </span>
       <h1>Como foi sua experiência com o Cofre Certo?</h1>
       <p>Sua resposta leva menos de 2 minutos e ajuda a melhorar para mais famílias brasileiras.</p>
     </div>
@@ -428,7 +420,7 @@
               class="field-textarea"
               id="mudanca"
               name="mudanca"
-              placeholder="Pode ser algo pequeno ou grande — qualquer resultado conta."
+              placeholder="Pode ser algo pequeno. Qualquer resultado conta."
             ></textarea>
           </div>
 
@@ -523,7 +515,6 @@
           rel="noopener"
         >
           Avaliar na Hotmart
-          <i class="ti ti-arrow-right"></i>
         </a>
         <p class="ty-optional">Opcional — só se quiser :)</p>
       </div>
@@ -534,50 +525,19 @@
   <!-- ═══════════════════════════════
        FOOTER
   ═══════════════════════════════ -->
-  <footer id="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div>
-          <img src="imagens/logo_dark.png" alt="Cofre Certo" class="footer-logo">
-          <p class="footer-tagline">"Guarde no lugar certo, viva sem sufoco."</p>
-          <p class="footer-copy">© 2026 Cofre Certo. Todos os direitos reservados.</p>
-        </div>
+  <footer class="rodape">
+  <div class="faixa">
+    <div><img src="imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <ul>
+      <li><a href="index.html">Conheça a planilha</a></li>
+      <li><a href="exterior/">Mora fora do Brasil? Veja a edição exterior</a></li>
+      <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
+    </ul>
+    <p>© 2026 Cofre Certo</p>
+  </div>
+</footer>
 
-        <div>
-          <p class="footer-heading">Produto</p>
-          <nav class="footer-links">
-            <a href="index.html#como-funciona">Como funciona</a>
-            <a href="index.html#funcionalidades">Funcionalidades</a>
-            <a href="index.html#para-quem">Para quem é</a>
-            <a href="index.html#pacote">O que vem no pacote</a>
-            <a href="index.html#faq">Perguntas frequentes</a>
-            <a href="https://pay.hotmart.com/I105294110E" target="_blank" rel="noopener">Comprar</a>
-            <a href="feedback.html">Deixar avaliação</a>
-          </nav>
-        </div>
 
-        <div>
-          <p class="footer-heading">Confiança</p>
-          <div class="footer-trust">
-            <div class="footer-trust-item">
-              <i class="ti ti-lock"></i>
-              <span>Pagamento via Hotmart</span>
-            </div>
-            <div class="footer-trust-item">
-              <i class="ti ti-shield-check"></i>
-              <span>Garantia incondicional de 7 dias</span>
-            </div>
-            <div class="footer-trust-item">
-              <i class="ti ti-rotate-clockwise"></i>
-              <span>Atualizações futuras inclusas</span>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <p class="footer-bottom">cofrecerto.com.br</p>
-    </div>
-  </footer>
 
   <!-- ═══════════════════════════════
        JAVASCRIPT

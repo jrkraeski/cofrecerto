@@ -1,6 +1,6 @@
 /* ═══════════════════════════════════════════════════════════════
    COFRE CERTO — Landing Page Styles
-   Aderente ao brandbook v1.0
+   Usado só por feedback.html. O site usa site.css
 ═══════════════════════════════════════════════════════════════ */
 
 /* ─── RESET ─── */
@@ -18,15 +18,15 @@ ul { list-style: none; }
 
 /* ─── DESIGN TOKENS — Brandbook v1.0 ─── */
 :root {
-  --verde-noite:   #0D2818;
-  --verde-cofre:   #1B4332;
+  --verde-noite:   #123F2D;
+  --verde-cofre:   #123F2D;
   --verde-medio:   #2D6A4F;
   --verde-claro:   #40916C;
   --verde-acao:    #52B788;
   --verde-suave:   #EDF4EE;
   --verde-palido:  #F4F7F4;
-  --dourado:       #D4A017;
-  --dourado-claro: #F0C040;
+  --dourado:       #F5B82E;
+  --dourado-claro: #FFCB52;
 
   --fundo:         #F4F7F4;
   --fundo-card:    #FFFFFF;
@@ -40,7 +40,7 @@ ul { list-style: none; }
   --atencao:   #F59E0B;
   --alerta:    #EF4444;
 
-  --font: 'Plus Jakarta Sans', 'Inter', system-ui, sans-serif;
+  --font: 'Atkinson Hyperlegible Next', system-ui, sans-serif;
   --container: 1160px;
   --section-y: clamp(64px, 9vw, 104px);
 
@@ -1194,3 +1194,6 @@ section { padding: var(--section-y) 0; }
   .transf-col { padding: 26px 22px; }
   .footer-trust { align-items: flex-start; }
 }
+
+/* identidade 2.0 */
+h1, h2, h3, .btn { font-family: 'Gabarito', system-ui, sans-serif; }

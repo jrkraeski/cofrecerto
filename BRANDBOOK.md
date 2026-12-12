@@ -1,268 +1,124 @@
-# Cofre Certo — Brandbook Oficial
-**Guia de Identidade Visual e Verbal**
-Versão 1.0 — 2025
-
----
-
-## 1. Essência da Marca
-
-### Nome
-**Cofre Certo**
-
-### Tagline
-> "Guarde no lugar certo, viva sem sufoco."
-
-### Missão
-Ajudar famílias brasileiras a saírem do vermelho e construírem uma vida financeira com clareza e esperança — sem julgamento e sem complicação.
-
-### Visão
-Ser a ferramenta financeira favorita de quem está recomeçando do zero ou do negativo.
-
-### Posicionamento
-Não é um banco. Não é um app. É uma planilha feita por quem já esteve no vermelho, para quem quer sair dele.
-
-### Arquétipo: O Sábio + O Cara do Povo
-- Fala como um amigo que entende de dinheiro — não como um banco que instrui
-- Tem credibilidade por experiência, não por teoria
-- É acessível sem ser amador
-
----
-
-## 2. Tom de Voz
-
-### A marca É:
-- Próxima e empática
-- Direta e sem jargão
-- Honesta mesmo quando a verdade é difícil
-- Esperançosa sem prometer milagres
-
-### A marca NÃO É:
-- Fria ou corporativa
-- Condescendente
-- Prometedora de enriquecimento rápido
-- Técnica sem necessidade
+# Cofre Certo: guia da marca
 
-### Frases que a marca usa
-- "A gente sabe como é estar no vermelho. Sem julgamento — só método."
-- "Não precisa ser rico para organizar. Precisa de método."
-- "A virada começa com uma decisão."
-- "Guarde no lugar certo, viva sem sufoco."
+Versão 2.0, dezembro de 2026. A versão 1.0 está em `arquivo/site_v1/BRANDBOOK.md`. Versão visual: `docs/brandbook.html`.
 
-### Frases que a marca NUNCA usa
-- "É simples!" — minimiza a dificuldade real
-- "Todo mundo consegue!" — soa vazio
-- "Nossa plataforma inovadora" — somos uma planilha; honestidade acima de tudo
-- "Invista em seu futuro!" — genérico demais
-
----
-
-## 3. Paleta de Cores
-
-| Nome | HEX | RGB | Uso |
-|------|-----|-----|-----|
-| Verde Noite | `#0D2818` | 13, 40, 24 | Fundo de hero, seções escuras, footer |
-| Verde Cofre | `#1B4332` | 27, 67, 50 | Cor primária, navbar, ícones principais |
-| Verde Médio | `#2D6A4F` | 45, 106, 79 | Gradientes, elementos secundários |
-| Verde Ação | `#52B788` | 82, 183, 136 | Botões, CTAs, ícones de funcionalidade |
-| Verde Suave | `#EDF4EE` | 237, 244, 238 | Fundos de seções alternadas |
-| Verde Pálido | `#F4F7F4` | 244, 247, 244 | Fundo geral da página |
-| Dourado | `#D4A017` | 212, 160, 23 | Palavra "Certo" no logo, botões principais, destaques premium |
-| Dourado Claro | `#F0C040` | 240, 192, 64 | Hover do dourado, estrelas, highlights |
-| Branco | `#FFFFFF` | 255, 255, 255 | Fundos de cards, texto em fundos escuros |
-| Texto Principal | `#1C2B1E` | 28, 43, 30 | Títulos e corpo em fundos claros |
-| Texto Secundário | `#4A6350` | 74, 99, 80 | Subtítulos, descrições |
-| Texto Muted | `#7A9480` | 122, 148, 128 | Placeholders, rodapés, informações terciárias |
-| Borda | `#D1E8D4` | 209, 232, 212 | Divisores, bordas de card |
-| Positivo | `#52B788` | 82, 183, 136 | Saldo positivo, sucesso |
-| Atenção | `#F59E0B` | 245, 158, 11 | Alertas moderados |
-| Alerta | `#EF4444` | 239, 68, 68 | Saldo negativo, erros, dores |
-
----
-
-## 4. Tipografia
-
-### Família Principal
-**Plus Jakarta Sans**
-
-**Importação Google Fonts:**
-```
-https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap
-```
-
-**Fallback:** Inter, system-ui, sans-serif
-
-### Escala Tipográfica
-
-| Nome | Tamanho | Peso | Uso |
-|------|---------|------|-----|
-| Display | clamp(2rem, 5vw, 3.25rem) | 800 | Headlines de hero |
-| H1 | clamp(1.6rem, 3.5vw, 2.4rem) | 700 | Títulos de seção |
-| H2 | clamp(1.1rem, 2vw, 1.35rem) | 600 | Subtítulos, cards |
-| Body | 1rem | 400 | Texto corrido |
-| Small | 0.875rem | 400 | Labels, rodapés |
-| Micro | 0.75rem | 500 | Badges, pills |
-
----
-
-## 5. Logo
-
-### Arquivos Disponíveis
-- `docs/imagens/logo.png` — horizontal, para fundos claros (navbar, materiais impressos)
-- `docs/imagens/logo_dark.png` — para fundos escuros (footer, banners escuros)
-
-### Conceito do Ícone
-Cadeado com arco (shackle) dourado semi-aberto à direita.
-O arco aberto simboliza **libertação financeira** — não prisão.
-- Corpo do cadeado: verde escuro `#1B4332`
-- Arco: dourado `#D4A017`
-
-### Regras de Uso
-
-**Faça:**
-- Altura mínima: 32px (digital) / 15mm (impresso)
-- Sempre manter proporções — nunca distorcer
-- Sobre fundos claros → usar `logo.png`
-- Sobre fundos escuros → usar `logo_dark.png`
-
-**Nunca faça:**
-- Usar o ícone sem o nome em comunicações oficiais
-- Alterar as cores do logo
-- Distorcer ou rotacionar o logo
-- Usar sobre fundos que comprometam a leitura
-
-### Espaçamento de Proteção
-Manter ao redor do logo um espaço equivalente à altura da letra "C" de "Cofre" em todas as direções.
-
----
-
-## 6. Iconografia
-
-**Biblioteca:** Tabler Icons (tabler.io)
-
-**Importação:**
-```
-https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@latest/tabler-icons.min.css
-```
-
-### Ícones Principais da Marca
-
-| Uso | Classe Tabler |
-|-----|--------------|
-| Segurança / Garantia | `ti-shield-check` |
-| Formulário celular | `ti-device-mobile` |
-| E-mail / Alertas | `ti-mail` |
-| Dashboard / Gráficos | `ti-chart-bar` |
-| Metas | `ti-target` |
-| Dívidas | `ti-trending-down` |
-| Família CLT | `ti-users` |
-| Autônomo / MEI | `ti-briefcase` |
-| Configuração | `ti-settings` |
-| Download | `ti-download` |
-| Confirmação | `ti-check` |
-| Erro / Dor | `ti-x` |
-
----
-
-## 7. Componentes de Botão
-
-### Botão Dourado — CTA Principal
-```css
-background: #D4A017;
-color: #0D2818;
-padding: 16px 40px;
-border-radius: 10px;
-font-weight: 700;
-box-shadow: 0 4px 16px rgba(212,160,23,.35);
-
-/* Hover */
-background: #F0C040;
-```
-
-### Botão Verde — CTA Secundário
-```css
-background: #52B788;
-color: #ffffff;
-padding: 13px 28px;
-border-radius: 10px;
-font-weight: 600;
-
-/* Hover */
-background: #40916C;
-```
-
-### Botão Ghost Claro — sobre fundos claros
-```css
-background: transparent;
-border: 1.5px solid #52B788;
-color: #52B788;
-
-/* Hover */
-background: #EDF4EE;
-```
-
-### Botão Ghost Escuro — sobre fundos escuros
-```css
-background: transparent;
-border: 1.5px solid rgba(255,255,255,.35);
-color: rgba(255,255,255,.85);
-
-/* Hover */
-background: rgba(255,255,255,.08);
-```
-
----
-
-## 8. Espaçamento e Grid
-
-| Propriedade | Valor |
-|-------------|-------|
-| Container máximo | 1160px |
-| Padding lateral (mobile) | 24px |
-| Padding lateral (desktop) | 40px |
-| Espaçamento entre seções | clamp(64px, 9vw, 104px) |
-| Gap entre cards (padrão) | 16px |
-| Gap entre cards (seções maiores) | 24px |
-| Border-radius pequeno | 6px |
-| Border-radius médio | 10px |
-| Border-radius grande | 16px |
-| Border-radius extra | 24px |
-
----
-
-## 9. Valores da Marca
-
-1. **Empatia sem paternalismo** — entendemos a dor sem tratar o cliente como vítima
-2. **Clareza acima de tudo** — sem jargão, sem enrolação, sem letras miúdas
-3. **Método, não magia** — não prometemos riqueza rápida, prometemos organização
-4. **Honestidade mesmo quando dói** — se o produto tem limitação, falamos
-5. **Esperança com responsabilidade** — acreditamos na virada, mas sem promessas vazias
-
----
-
-## 10. Personas do Público
-
-### Família CLT
-Casal com filhos, salário fixo, quer parar de "chegar no limite" todo mês.
-Dor principal: dinheiro que some antes do fim do mês sem saber para onde foi.
-
-### Autônomo / MEI
-Renda variável, sem FGTS, precisa de reserva para meses fracos.
-Dor principal: incerteza sobre quanto guardar e como equilibrar meses bons e ruins.
-
-### Negativado / Endividado
-Nome sujo ou cartão no limite. Quer um plano real para sair do vermelho.
-Dor principal: vergonha + sensação de que "é tarde demais" para organizar.
-
----
-
-## 11. Referências de Uso
-
-- **Site:** cofrecerto.com.br
-- **Checkout:** https://pay.hotmart.com/I105294110E
-- **Logo claro:** `docs/imagens/logo.png`
-- **Logo escuro:** `docs/imagens/logo_dark.png`
-
----
-
-*Cofre Certo © 2025 — Este documento é confidencial e de uso interno.*
-*Todo material criado para a marca deve consultar este brandbook antes de qualquer produção.*
+## 1. O que ficou e o que mudou
+
+| Item | Decisão | Motivo |
+|---|---|---|
+| Nome e slogan | Ficam | O nome é curto e diz o que o produto faz. O slogan resume o benefício |
+| Tom de voz | Fica | Honesto e sem julgamento. É o que mais diferencia a marca |
+| Verde | Fica, um pouco mais vivo | Mantém o reconhecimento |
+| Cadeado com arco solto | **Sai** | Parecia quebrado, e cadeado lembra senha, não dinheiro |
+| Mostarda `#D4A017` | **Vira amarelo ipê** `#F5B82E` | A mostarda escurecia tudo e dava ar de banco antigo |
+| Lilás | **Entra** | Verde com amarelo, sozinhos, lembram banco e camisa da seleção. O lilás dá identidade própria |
+| Plus Jakarta Sans | **Sai** | Muito comum em sites gerados por modelo |
+| Ícones Tabler, cartões iguais, setas em botões | **Saem** | Era o que mais dava cara de padrão pronto. No lugar, entra o próprio produto |
+| Público | **Mais amplo** | Antes: negativado, CLT e MEI. Agora: qualquer casa que divide dinheiro, no Brasil ou fora |
+
+## 2. Essência
+
+**Slogan:** Guarde no lugar certo, viva sem sufoco.
+
+**O que é:** uma planilha que mostra como cada mês vai fechar antes de ele chegar.
+
+**O que não é:** banco, aplicativo, curso de investimento ou promessa de enriquecer.
+
+**A ideia que guia tudo:** o futuro do seu dinheiro já está meio escrito, nas contas fixas e nas parcelas. O Cofre Certo deixa você ler antes.
+
+**Valores**
+
+1. Clareza: se precisa de explicação, reescreva.
+2. Método, não mágica: prometemos organização, não riqueza.
+3. Honestidade: dizemos o que a planilha não faz e que usamos IA para criá-la.
+4. Respeito: dívida é situação, não defeito.
+
+## 3. Para quem
+
+| Pessoa | O que dói | O que mostrar |
+|---|---|---|
+| Quem divide a casa | "Eu pago mais que você?" | Divisão pela renda e acerto do mês |
+| Quem vive no cartão | "De onde veio essa fatura?" | Parcelas caindo nos próximos meses |
+| Quem está devendo | "Isso acaba quando?" | Ordem de pagamento e data para quitar |
+| Quem tem renda que varia | "E se o mês que vem for fraco?" | Saldo futuro e reserva |
+| Brasileiro no exterior | "Quanto chega de verdade lá?" | Câmbio real de cada envio |
+
+## 4. Como a marca fala
+
+Fala como um amigo que entende de conta: direto, calmo e do lado da pessoa.
+
+| Em vez de | Escreva |
+|---|---|
+| "É simples!", "Todo mundo consegue!" | "Leva uns 10 minutos, uma vez só." |
+| "Plataforma inovadora" | "Uma planilha" |
+| "Transforme sua vida financeira" | "Veja como o mês vai fechar" |
+| "Você gastou demais" | "Restaurante passou R$ 188 do limite" |
+| "Última chance!", contador, preço riscado falso | O preço, e pronto |
+
+**Regras de texto**
+
+- Comece pela pergunta que a pessoa já se faz.
+- Use números e exemplos no lugar de adjetivos.
+- Só maiúscula no início da frase. Nada de frase toda em caixa alta.
+- O botão diz o que acontece: "Comprar por R$ 35".
+- Não cite Banco Central, Serasa ou outra instituição como apoio sem ter a fonte.
+- Não prometa recurso que não está no arquivo à venda.
+
+## 5. Símbolo
+
+Uma porta de cofre. O segredo é um círculo e, no lugar do ponteiro, há um "certo". As dobradiças à esquerda mostram que é porta, não aplicativo.
+
+| Arquivo | Uso |
+|---|---|
+| `docs/imagens/logo.png` | Fundo claro |
+| `docs/imagens/logo_dark.png` | Fundo verde |
+| `docs/marca/simbolo.svg` | Ícone do navegador, perfil, fundo claro |
+| `docs/marca/simbolo-claro.svg` | Símbolo em fundo verde |
+| `docs/marca/hotmart_600.png` | Imagem quadrada da Hotmart |
+| `docs/marca/compartilhar.png` | Prévia em WhatsApp e redes |
+
+**Regras:** deixe em volta um espaço igual à largura de uma dobradiça dupla. Altura mínima de 28 px com o nome e 16 px só o símbolo. Não gire, não ponha sombra, não troque as cores e não use sobre foto.
+
+## 6. Cores
+
+| Nome | Código | Uso |
+|---|---|---|
+| Verde cofre | `#123F2D` | Cor principal. Fundos grandes e texto sobre lilás |
+| Lilás | `#D9CBF4` | O dinheiro já comprometido, seleção e destaque |
+| Lilás claro | `#F1EBFB` | Fundo de apoio |
+| Ipê | `#F5B82E` | Comprar e preço. Pouco e sempre com função |
+| Tinta | `#14231B` | Texto |
+| Branco | `#FFFFFF` | Fundo principal |
+
+**Proporção:** branco e verde dominam, o lilás apoia, o ipê aponta. Em uma mesma tela, só um elemento ipê deve pedir clique.
+
+**Dentro da planilha** valem também vermelho `#B3261E` para atenção e verde `#1E7A4C` para tudo certo, sempre com sinal ou palavra junto. Quem não distingue cores precisa entender.
+
+**Contraste:** texto sempre em verde ou tinta sobre lilás e ipê. Nunca branco sobre ipê.
+
+## 7. Letras
+
+- **Gabarito**, peso 700: títulos, números grandes e botões. Fundição brasileira, formas redondas.
+- **Atkinson Hyperlegible Next**, pesos 400 e 600: todo o resto. Foi desenhada para quem enxerga mal e diferencia bem 0 de O e 1 de l, o que importa quando o assunto é valor.
+- Na planilha, Calibri, que já vem no computador de quem compra.
+
+As duas são gratuitas no Google Fonts.
+
+## 8. Elemento próprio: as doze portas
+
+Doze portas de cofre, uma por mês, que se enchem de lilás conforme o dinheiro fica comprometido. É a ideia da marca em uma imagem. Use no site, nas redes e em vídeos, sempre com valores de exemplo que somem certo.
+
+## 9. Imagens
+
+- Mostre a planilha de verdade, com a família de exemplo e números que batem.
+- Recorte grande e legível. Uma imagem responde uma pergunta.
+- Não use bancos de imagem com moedas, cofrinho de porco ou gente sorrindo para o notebook.
+- Não invente depoimento, número de clientes ou avaliação.
+
+## 10. Antes de publicar
+
+- [ ] Dá para dizer isso em uma mensagem para um amigo?
+- [ ] O arquivo à venda faz o que o texto promete?
+- [ ] Todo número tem fonte ou está marcado como exemplo?
+- [ ] Lê bem no celular?
+- [ ] Há só um pedido de clique em destaque?
