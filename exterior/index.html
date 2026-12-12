@@ -41,8 +41,9 @@
       <a href="#funcionalidades">Por dentro</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#faq">Perguntas</a>
+      <a href="../">Moro no Brasil</a>
     </nav>
-    <a class="botao ipe menor" href="#pacote" data-compra="topo">Comprar por US$ 7</a>
+    <a class="botao ipe menor" href="#pacote" data-compra="topo">Ver preço</a>
   </div>
 </header>
 
@@ -155,11 +156,11 @@
 </footer>
 
 <script>
-  // Cole aqui o link de pagamento da edição exterior, criado na Hotmart. Enquanto estiver vazio, o botão mostra "Em breve".
+  // Cole aqui o link de pagamento da edição exterior, criado na Hotmart. Com ele preenchido, todos os botões passam a vender.
+  // Vazio, a página mostra "Em breve". Ao preencher, apague também a linha "noindex" no topo deste arquivo.
   const CHECKOUT_EXTERIOR = "";
 
-  const botao = document.getElementById("comprar");
-  if (CHECKOUT_EXTERIOR) { botao.href = CHECKOUT_EXTERIOR; botao.textContent = "Comprar a edição exterior"; botao.removeAttribute("aria-disabled"); }
+  if (CHECKOUT_EXTERIOR) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_EXTERIOR; a.textContent = "Comprar por US$\u00a07"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "exterior" })));
 
   // Câmbio real = reais que chegam / (valor enviado + tarifa)

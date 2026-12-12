@@ -39,6 +39,7 @@
       <a href="#funcionalidades">Por dentro</a>
       <a href="#como-funciona">Como funciona</a>
       <a href="#faq">Perguntas</a>
+      <a href="exterior/">Moro fora do Brasil</a>
     </nav>
     <a class="botao ipe menor" href="https://pay.hotmart.com/I105294110E" data-compra="topo">Comprar por R$ 35</a>
   </div>
@@ -55,6 +56,7 @@
         <a class="ligacao" href="#funcionalidades">Ver a planilha por dentro</a>
       </div>
       <p class="miudo">Para Excel e Google Planilhas. Pagamento único, 7 dias para pedir o dinheiro de volta.</p>
+      <p class="miudo">Mora fora do Brasil? <a class="ligacao" href="exterior/">Conheça a edição exterior</a></p>
     </div>
     <div>
       <fieldset class="compras">
@@ -148,6 +150,27 @@
   </div>
 </section>
 
+<section class="edicoes espaco" id="edicoes">
+  <div class="faixa">
+    <h2>Onde você mora hoje?</h2>
+    <p>São duas planilhas, cada uma pensada para uma rotina. Escolha a sua.</p>
+    <div class="escolha">
+      <div>
+        <h3>Moro no Brasil</h3>
+        <p>Contas em reais, cartão com fatura, parcelas e plano para sair das dívidas.</p>
+        <p class="valor">R$ 35</p>
+        <a class="botao" href="#pacote">Ver o que vem no pacote</a>
+      </div>
+      <div class="fora">
+        <h3>Moro fora do Brasil</h3>
+        <p>O mês na moeda do seu país, em português. Cada envio para a família mostra o câmbio que você pagou de verdade.</p>
+        <p class="valor">US$ 7</p>
+        <a class="botao ipe" href="exterior/">Conhecer a edição exterior</a>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="oferta espaco" id="pacote">
   <div class="faixa">
     <div>
@@ -227,6 +250,7 @@
   });
   desenhar();
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "brasil" })));
+  document.querySelectorAll('a[href="exterior/"]').forEach(a => a.addEventListener("click", () => gtag("event", "ver_edicao_exterior")));
 </script>
 </body>
 </html>
