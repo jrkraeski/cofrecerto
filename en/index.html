@@ -12,8 +12,6 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cofre Certo: a household budget spreadsheet</title>
-  <!-- Tirar a linha abaixo quando existir o link de pagamento da edicao em ingles -->
-  <meta name="robots" content="noindex">
   <meta name="description" content="Paychecks, bills, card debt and your mortgage in one spreadsheet that shows how each month will end. For Excel and Google Sheets. $7, one-time payment.">
   <meta property="og:title" content="Cofre Certo: a household budget spreadsheet">
   <meta property="og:description" content="Know how each month will end before it does. For Excel and Google Sheets. $7, one-time payment.">
@@ -212,7 +210,7 @@
 
 <script>
   // Cole aqui o link de pagamento da Hotmart da edicao em ingles. Vazio, a pagina mostra "Coming soon".
-  const CHECKOUT_EN = "";
+  const CHECKOUT_EN = "https://pay.hotmart.com/E108930903P";
   if (CHECKOUT_EN) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_EN; a.textContent = "Buy for $7"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "usa" })));
 
