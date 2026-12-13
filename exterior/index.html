@@ -6,6 +6,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -26,8 +27,8 @@
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css?v=2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../site.css?v=3">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -44,9 +45,21 @@
       <a href="#faq">Perguntas</a>
       <a href="../">Moro no Brasil</a>
     </nav>
-    <a class="botao ipe menor" href="#pacote" data-compra="topo">Ver preço</a>
+    <details class="menu"><summary>Menu</summary>
+      <ul>
+        <li><a href="#funcionalidades">Por dentro</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#faq">Perguntas</a></li>
+        <li><a href="../">Moro no Brasil</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="#pacote" data-compra="topo">Ver preço</a>
   </div>
 </header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
 
 <main id="conteudo">
 <section class="abertura">
@@ -146,7 +159,7 @@
 
 <footer class="rodape">
   <div class="faixa">
-    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Veja o mês antes de ele chegar.</p></div>
     <ul>
       <li><a href="../">Mora no Brasil? Veja a edição Brasil</a></li>
       <li><a href="../es/" lang="es" hreflang="es">Versión en español</a></li>

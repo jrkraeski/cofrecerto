@@ -6,6 +6,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -30,8 +31,8 @@
   <link rel="icon" type="image/png" href="imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="site.css?v=2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="site.css?v=3">
 </head>
 <body>
 <a class="pular" href="#conteudo">Ir para o conteúdo</a>
@@ -48,15 +49,27 @@
       <a href="#faq">Perguntas</a>
       <a href="exterior/">Brasileiros no exterior</a>
     </nav>
-    <a class="botao ipe menor" href="https://pay.hotmart.com/I105294110E" data-compra="topo">Comprar por R$ 35</a>
+    <details class="menu"><summary>Menu</summary>
+      <ul>
+        <li><a href="#funcionalidades">Por dentro</a></li>
+        <li><a href="#como-funciona">Como funciona</a></li>
+        <li><a href="#faq">Perguntas</a></li>
+        <li><a href="exterior/">Brasileiros no exterior</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="https://pay.hotmart.com/I105294110E" data-compra="topo">Comprar por R$ 35</a>
   </div>
 </header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
 
 <main id="conteudo">
 <section class="abertura">
   <div class="faixa">
+    <h1>Quanto do salário que ainda nem caiu você já gastou?</h1>
     <div>
-      <h1>Quanto do salário que ainda nem caiu você já gastou?</h1>
       <p>O Cofre Certo é uma planilha que junta renda, contas fixas e parcelas do cartão e mostra como cada mês vai fechar, até dezembro.</p>
       <div class="acoes">
         <a class="botao ipe" href="https://pay.hotmart.com/I105294110E" data-compra="abertura">Comprar por R$ 35</a>
@@ -70,10 +83,10 @@
         <legend>Faça o teste: marque o que você está pagando.</legend>
         <div id="compras"></div>
       </fieldset>
-      <div class="cofre" id="cofre" role="img" aria-label="Doze meses com o valor das parcelas de cada um"></div>
       <p class="resposta" id="resposta" aria-live="polite"></p>
     </div>
   </div>
+  <div class="cofre" id="cofre" role="img" aria-label="Doze meses com o valor das parcelas de cada um"></div>
 </section>
 
 <section class="dentro espaco" id="funcionalidades">
@@ -172,13 +185,13 @@
         <h3>Sou do Brasil e moro fora</h3>
         <p>O mês na moeda do seu país, em português. Cada envio para a família mostra o câmbio que você pagou de verdade.</p>
         <p class="valor">US$ 7</p>
-        <a class="botao ipe" href="exterior/">Conhecer a edição exterior</a>
+        <a class="botao claro" href="exterior/">Conhecer a edição exterior</a>
       </div>
       <div class="fora" lang="es">
         <h3>Vivo en América Latina</h3>
         <p>En español, con pago por quincena, meses sin intereses o cuotas, día de corte y aguinaldo.</p>
         <p class="valor">US$ 7</p>
-        <a class="botao ipe" href="es/" hreflang="es">Ver la edición en español</a>
+        <a class="botao claro" href="es/" hreflang="es">Ver la edición en español</a>
       </div>
       <div lang="en">
         <h3>I live in the United States</h3>
@@ -228,7 +241,7 @@
 
 <footer class="rodape">
   <div class="faixa">
-    <div><img src="imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <div><img src="imagens/logo_dark.png" alt="Cofre Certo"><p>Veja o mês antes de ele chegar.</p></div>
     <ul>
       <li><a href="calculadora-dividir-contas-da-casa/">Calculadora grátis: dividir as contas da casa</a></li>
       <li><a href="calculadora-quitar-dividas/">Calculadora grátis: quitar dívidas</a></li>
@@ -258,8 +271,8 @@
     COMPRAS.forEach(c => { if (c[3]) for (let k = 0; k < c[1]; k++) soma[k] += c[2]; });
     [...$("cofre").children].forEach((p, i) => {
       const n = soma[i] / total;
-      p.style.setProperty("--n", soma[i] ? .42 + .58 * n : 0);
-      p.className = "porta" + (soma[i] ? " tem" : "") + (n > .8 ? " cheia" : "");
+      p.style.setProperty("--n", n);
+      p.className = "porta" + (soma[i] ? " tem" : "");
       p.lastChild.textContent = soma[i] ? reais(soma[i]) : "livre";
     });
     const fim = soma.filter(v => v > 0).length - 1, ano = soma.reduce((a, b) => a + b, 0);

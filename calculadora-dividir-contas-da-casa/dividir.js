@@ -1,5 +1,5 @@
 // Divide as contas da casa (usa ../calculadora.js). Tudo em centavos inteiros, para a soma das partes bater com o total.
-const CORES = ["#D9CBF4", "#F5B82E", "#FFFFFF", "#7FC4A0", "#F2A58E", "#9CC9EE"], MAX = 6;
+const CORES = ["#D9CBF4", "#7FC4A0", "#FFFFFF", "#F2A58E", "#9CC9EE", "#A98BE8"], MAX = 6;
 // reparte um valor segundo os pesos; as sobras de centavo vao para quem tem a maior fracao
 function repartir(valor, pesos) {
   const soma = pesos.reduce((a, b) => a + b, 0);
