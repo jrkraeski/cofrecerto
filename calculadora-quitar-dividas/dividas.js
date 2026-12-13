@@ -1,5 +1,5 @@
 // Simula a quitacao das dividas mes a mes (usa ../calculadora.js). Mesma logica da aba Sair das Dividas da planilha.
-const CORES = ["#F5B82E", "#D9CBF4", "#7FC4A0", "#F2A58E", "#9CC9EE", "#FFFFFF"], MAX = 6, LIMITE = 480;
+const CORES = ["#D9CBF4", "#7FC4A0", "#FFFFFF", "#F2A58E", "#9CC9EE", "#A98BE8"], MAX = 6, LIMITE = 480;
 
 // "12,5", "12.5" e "12,5%" viram 0.125; vazio vira 0; texto invalido vira null
 function taxa(txt) {

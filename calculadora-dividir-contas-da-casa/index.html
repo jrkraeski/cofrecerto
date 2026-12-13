@@ -27,9 +27,9 @@
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css?v=2">
-  <link rel="stylesheet" href="../calculadora.css?v=2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../site.css?v=3">
+  <link rel="stylesheet" href="../calculadora.css?v=3">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora para dividir as contas da casa","url":"https://cofrecerto.com.br/calculadora-dividir-contas-da-casa/","applicationCategory":"FinanceApplication","operatingSystem":"Navegador","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
 </head>
 <body>
@@ -45,9 +45,19 @@
       <a href="#como-calcular">Como calcular</a>
       <a href="#perguntas">Perguntas</a>
     </nav>
-    <a class="botao ipe menor" href="../" data-planilha="topo">Ver a planilha</a>
+    <details class="menu"><summary>Menu</summary>
+      <ul>
+        <li><a href="#como-calcular">Como calcular</a></li>
+        <li><a href="#perguntas">Perguntas</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="../" data-planilha="topo">Ver a planilha</a>
   </div>
 </header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
 
 <main id="conteudo">
 <section class="abertura conta">
@@ -71,7 +81,7 @@
       <div class="barra" id="barra" aria-hidden="true"></div>
       <ul class="partes" id="partes"></ul>
       <p class="acerto" id="acerto" role="status"></p>
-      <button class="botao ipe copiar" type="button" id="copiar">Copiar o resultado</button>
+      <button class="botao claro copiar" type="button" id="copiar">Copiar o resultado</button>
     </div>
   </div>
 </section>
@@ -127,7 +137,7 @@
 
 <footer class="rodape">
   <div class="faixa">
-    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Veja o mês antes de ele chegar.</p></div>
     <ul>
       <li><a href="../">Planilha financeira Cofre Certo</a></li>
       <li><a href="../calculadora-quitar-dividas/">Calculadora grátis: quitar dívidas</a></li>
@@ -138,6 +148,6 @@
 </footer>
 
 <script src="../calculadora.js?v=1"></script>
-<script src="dividir.js?v=2"></script>
+<script src="dividir.js?v=3"></script>
 </body>
 </html>

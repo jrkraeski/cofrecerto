@@ -6,6 +6,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -17,22 +18,21 @@
   <link rel="icon" type="image/svg+xml" href="../../marca/simbolo.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../../site.css?v=2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../../site.css?v=3">
   <style>
     .cabeza{background:var(--verde);color:#fff;padding-block:clamp(36px,5vw,64px)}
-    .cabeza h1{font-size:clamp(2.2rem,4.6vw,3.5rem)}
     .cabeza p{color:var(--sobre-verde);margin-top:20px}
     .textos{display:grid;grid-template-columns:1fr 1fr;gap:56px clamp(32px,5vw,72px);margin-top:40px}
     .textos article{display:flex;flex-direction:column;align-items:flex-start;min-width:0}
     .textos pre{font:inherit;white-space:pre-wrap;overflow-wrap:anywhere;margin:14px 0 20px;padding:0;max-width:56ch}
-    .textos .botao{margin-top:auto;min-width:150px;border:0}
+    .textos .botao{margin-top:auto;min-width:150px}
     .fotos{display:grid;grid-template-columns:1fr 1fr;gap:44px clamp(24px,4vw,48px);margin-top:40px}
     .fotos li{display:flex;flex-direction:column;align-items:flex-start}
-    .foto{display:block;width:100%;border:1px solid #CDBDEB;border-radius:14px;overflow:hidden;background:#fff}
+    .foto{display:block;width:100%;border:1px solid var(--linha);background:#fff}
     .foto img{width:100%;height:auto}
     .fotos p{margin:12px 0 4px}
-    .fotos .ligacao{padding:10px 0}
+    .fotos .ligacao{padding:0}
     .reglas li{padding:14px 0;border-bottom:1px solid var(--linha)}
     .nota{margin-top:18px}
     @media(max-width:760px){.textos,.fotos{grid-template-columns:minmax(0,1fr)}}

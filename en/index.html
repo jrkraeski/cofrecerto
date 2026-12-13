@@ -6,6 +6,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -30,14 +31,8 @@
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css?v=2">
-  <style>
-    .compras .pagamento{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:4px}
-    .compras label{display:block;font-size:1.06rem}
-    .compras input,.compras select{width:100%;min-height:48px;margin-top:6px;border:2px solid #5E8873;border-radius:10px;background:var(--verde);color:#fff;font:600 1.05rem var(--texto);padding:6px 10px;color-scheme:dark}
-    @media(max-width:400px){.compras .pagamento{grid-template-columns:1fr}}
-  </style>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../site.css?v=3">
 </head>
 <body>
 <a class="pular" href="#content">Skip to content</a>
@@ -54,15 +49,27 @@
       <a href="#how-it-works">How it works</a>
       <a href="#questions">Questions</a>
     </nav>
-    <a class="botao ipe menor" href="#package" data-compra="topo">See price</a>
+    <details class="menu"><summary>Menu</summary>
+      <ul>
+        <li><a href="#made-for-you">Made for the US</a></li>
+        <li><a href="#inside">Look inside</a></li>
+        <li><a href="#how-it-works">How it works</a></li>
+        <li><a href="#questions">Questions</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="#package" data-compra="topo">See price</a>
   </div>
 </header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
 
 <main id="content">
 <section class="abertura">
   <div class="faixa">
+    <h1>Some months bring an extra paycheck. Do&nbsp;you&nbsp;know which ones?</h1>
     <div>
-      <h1>Some months bring an extra paycheck. Do you know which ones?</h1>
       <p>Cofre Certo is a spreadsheet made for US households. It puts your paychecks, bills, card debt and mortgage in one place and shows how each month will end, all the way to December.</p>
       <div class="acoes">
         <a class="botao ipe" href="#package" data-compra="abertura">See price: $7</a>
@@ -73,15 +80,15 @@
     <div>
       <fieldset class="compras">
         <legend>Try it with your own payday.</legend>
-        <div class="pagamento">
+        <div class="campos">
           <label>Your next payday<input type="date" id="dia"></label>
           <label>You are paid<select id="freq"><option value="14">Every 2 weeks</option><option value="7">Every week</option></select></label>
         </div>
       </fieldset>
-      <div class="cofre" id="cofre" role="img" aria-label="Twelve months with the number of paychecks in each"></div>
       <p class="resposta" id="resposta" aria-live="polite"></p>
     </div>
   </div>
+  <div class="cofre" id="cofre" role="img" aria-label="Twelve months with the number of paychecks in each"></div>
 </section>
 
 <section class="local espaco" id="made-for-you">
@@ -118,7 +125,7 @@
       <article class="caso">
         <div><h3>What does my house really cost me?</h3>
         <p>Add up the loan, taxes, insurance, PMI and HOA. See what happens if taxes and insurance go up, how much interest a little extra each month saves, and when you may be able to ask to drop PMI. Made for fixed-rate loans.</p></div>
-        <a class="tela cabe" href="../imagens/en-mortgage.webp" target="_blank" rel="noopener" aria-label="Open the Mortgage image in full size"><img src="../imagens/en-mortgage.webp" alt="Mortgage tab with the full monthly cost, payoff date, interest saved and PMI date" loading="lazy"></a>
+        <a class="tela" href="../imagens/en-mortgage.webp" target="_blank" rel="noopener" aria-label="Open the Mortgage image in full size"><img src="../imagens/en-mortgage.webp" alt="Mortgage tab with the full monthly cost, payoff date, interest saved and PMI date" loading="lazy"></a>
       </article>
       <article class="caso">
         <div><h3>Which debt do I pay first?</h3>
@@ -142,6 +149,7 @@
         <div><dt>Goals</dt><dd>How much to set aside each month to get there on time.</dd></div>
       </dl>
     </div>
+    <p class="compra-celular"><a class="botao ipe" href="#package" data-compra="meio">See price: $7</a></p>
   </div>
 </section>
 
@@ -221,7 +229,7 @@
 
 <footer class="rodape">
   <div class="faixa">
-    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Everything in its place, and room to breathe.</p></div>
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>See the month before it gets here.</p></div>
     <ul>
       <li><a href="../es/" lang="es">Versión en español</a></li>
       <li><a href="../" lang="pt-BR">Versão em português</a></li>
@@ -254,7 +262,7 @@
       const mes = MONTHS[(m - 1 + i) % 12], ano = a + Math.floor((m - 1 + i) / 12), extra = n > normal;
       if (extra) extras.push(mes + " " + ano);
       rotulos.push(mes + " " + n);
-      p.className = "porta" + (extra ? " tem cheia" : ""); p.style.setProperty("--n", extra ? 1 : 0);
+      p.className = "porta" + (extra ? " tem" : ""); p.style.setProperty("--n", extra ? 1 : 0);
       p.firstChild.textContent = mes.slice(0, 3); p.lastChild.textContent = n + " checks";
     });
     const lista = extras.length > 1 ? extras.slice(0, -1).join(", ") + " and " + extras[extras.length - 1] : extras[0];

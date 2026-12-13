@@ -6,6 +6,7 @@
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -30,8 +31,8 @@
   <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
-  <link rel="stylesheet" href="../site.css?v=2">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../site.css?v=3">
 </head>
 <body>
 <a class="pular" href="#contenido">Ir al contenido</a>
@@ -48,15 +49,27 @@
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#preguntas">Preguntas</a>
     </nav>
-    <a class="botao ipe menor" href="#paquete" data-compra="topo">Ver precio</a>
+    <details class="menu"><summary>Menú</summary>
+      <ul>
+        <li><a href="#para-tu-pais">Para tu país</a></li>
+        <li><a href="#por-dentro">Por dentro</a></li>
+        <li><a href="#como-funciona">Cómo funciona</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="#paquete" data-compra="topo">Ver precio</a>
   </div>
 </header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
 
 <main id="contenido">
 <section class="abertura">
   <div class="faixa">
+    <h1>¿Cuánto de tu próximo sueldo ya está gastado?</h1>
     <div>
-      <h1>¿Cuánto de tu próximo sueldo ya está gastado?</h1>
       <p>Cofre Certo es una plantilla hecha para América Latina. Junta ingresos, cuentas fijas y compras a meses o en cuotas, y muestra cómo va a cerrar cada mes, hasta diciembre.</p>
       <div class="acoes">
         <a class="botao ipe" href="#paquete" data-compra="abertura">Ver precio: US$ 7</a>
@@ -69,10 +82,10 @@
         <legend>Haz la prueba: marca lo que estás pagando.</legend>
         <div id="compras"></div>
       </fieldset>
-      <div class="cofre" id="cofre" role="img" aria-label="Doce meses con el monto de las cuotas de cada uno"></div>
       <p class="resposta" id="resposta" aria-live="polite"></p>
     </div>
   </div>
+  <div class="cofre" id="cofre" role="img" aria-label="Doce meses con el monto de las cuotas de cada uno"></div>
 </section>
 
 <section class="local espaco" id="para-tu-pais">
@@ -109,7 +122,7 @@
       <article class="caso">
         <div><h3>¿Cuánto tendré que pagar de tarjeta en marzo?</h3>
         <p>Anota la compra una vez, con el número de cuotas o meses sin intereses. Cada pago cae solo en el estado de cuenta correcto, según el día de corte de tu tarjeta.</p></div>
-        <a class="tela cabe" href="../imagens/es-tarjetas.webp" target="_blank" rel="noopener" aria-label="Abrir la imagen de los Estados de Cuenta en tamaño grande"><img src="../imagens/es-tarjetas.webp" alt="Hoja Estados de Cuenta con el monto de cada tarjeta mes a mes y un gráfico" loading="lazy"></a>
+        <a class="tela cabe" href="../imagens/es-tarjetas.webp" target="_blank" rel="noopener" aria-label="Abrir la imagen de los Estados de Cuenta en tamaño grande"><picture><source media="(max-width:560px)" srcset="../imagens/es-tarjetas-celular.webp" width="960" height="907"><img src="../imagens/es-tarjetas.webp" alt="Hoja Estados de Cuenta con el monto de cada tarjeta mes a mes y un gráfico" loading="lazy"></picture></a>
       </article>
       <article class="caso">
         <div><h3>¿Quién paga cuánto, si uno gana más?</h3>
@@ -133,6 +146,7 @@
         <div><dt>Ingreso que varía</dt><dd>Anota lo que entró cada mes, si trabajas por tu cuenta.</dd></div>
       </dl>
     </div>
+    <p class="compra-celular"><a class="botao ipe" href="#paquete" data-compra="meio">Ver precio: US$ 7</a></p>
   </div>
 </section>
 
@@ -210,7 +224,7 @@
 
 <footer class="rodape">
   <div class="faixa">
-    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Cada cosa en su lugar, y tú sin apuros.</p></div>
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Mira el mes antes de que llegue.</p></div>
     <ul>
       <li><a href="../en/" lang="en" hreflang="en">English version</a></li>
       <li><a href="../" lang="pt-BR">Versão em português</a></li>
@@ -242,8 +256,8 @@
     COMPRAS.forEach(c => { if (c[3]) for (let k = 0; k < c[1]; k++) suma[k] += c[2]; });
     [...$("cofre").children].forEach((p, i) => {
       const n = suma[i] / total;
-      p.style.setProperty("--n", suma[i] ? .42 + .58 * n : 0);
-      p.className = "porta" + (suma[i] ? " tem" : "") + (n > .8 ? " cheia" : "");
+      p.style.setProperty("--n", n);
+      p.className = "porta" + (suma[i] ? " tem" : "");
       p.lastChild.textContent = suma[i] ? pesos(suma[i]) : "libre";
     });
     const fin = suma.filter(v => v > 0).length - 1, anio = suma.reduce((a, b) => a + b, 0);
