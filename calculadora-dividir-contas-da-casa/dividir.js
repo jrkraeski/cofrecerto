@@ -1,18 +1,5 @@
-// Divide as contas da casa. Tudo em centavos inteiros, para a soma das partes bater com o total.
+// Divide as contas da casa (usa ../calculadora.js). Tudo em centavos inteiros, para a soma das partes bater com o total.
 const CORES = ["#D9CBF4", "#F5B82E", "#FFFFFF", "#7FC4A0", "#F2A58E", "#9CC9EE"], MAX = 6;
-const $ = id => document.getElementById(id);
-const reais = c => "R$ " + (c / 100).toLocaleString("pt-BR", { minimumFractionDigits: c % 100 ? 2 : 0, maximumFractionDigits: 2 });
-const limpa = s => s.replace(/[&<>"]/g, c => "&#" + c.charCodeAt(0) + ";");
-const evento = (nome, d) => { if (window.gtag) gtag("event", nome, d); };
-
-// "3.200,50", "3200.5", "3.200" e "R$ 3200" viram centavos; vazio vira 0; texto invalido vira null
-function centavos(txt) {
-  let t = txt.replace(/R\$|\s/g, "");
-  if (!t) return 0;
-  if (t.includes(",")) t = t.replace(/\./g, "").replace(",", ".");
-  else if (/^\d{1,3}(\.\d{3})+$/.test(t)) t = t.replace(/\./g, "");
-  return /^(\d+\.?\d*|\.\d+)$/.test(t) && +t < 1e9 ? Math.round(+t * 100) : null;
-}
 // reparte um valor segundo os pesos; as sobras de centavo vao para quem tem a maior fracao
 function repartir(valor, pesos) {
   const soma = pesos.reduce((a, b) => a + b, 0);
@@ -87,16 +74,5 @@ document.querySelector(".conta").addEventListener("input", () => { calcular(); i
 $("form").addEventListener("submit", e => e.preventDefault());
 $("mais").addEventListener("click", () => { const f = incluir(); calcular(); f.querySelector("input").focus(); });
 $("pessoas").addEventListener("click", e => { const b = e.target.closest(".tirar"); if (b) { b.parentNode.remove(); calcular(); $("mais").focus(); } });
-$("copiar").addEventListener("click", async () => {
-  const b = $("copiar");
-  try { await navigator.clipboard.writeText(resumo); }
-  catch (e) {
-    const t = document.createElement("textarea"); t.value = resumo; document.body.append(t); t.select();
-    const ok = document.execCommand("copy"); t.remove();
-    if (!ok) { b.textContent = "Não deu para copiar neste navegador"; setTimeout(() => b.textContent = "Copiar o resultado", 4000); return; }
-  }
-  b.textContent = "Copiado"; evento("copiar_resultado", { calculadora: "dividir_contas" });
-  setTimeout(() => b.textContent = "Copiar o resultado", 2500);
-});
-document.querySelectorAll("[data-planilha]").forEach(a => a.addEventListener("click", () => evento("ver_planilha", { calculadora: "dividir_contas", local: a.dataset.planilha })));
+ligarBotoes("dividir_contas", () => resumo);
 calcular();

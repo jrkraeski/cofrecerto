@@ -56,3 +56,20 @@
   .texto th,.texto td{padding-right:6px;font-size:1rem}
 }
 .conta input[aria-invalid]{border-color:#F2A58E}
+
+/* quitar dividas */
+.divida{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px 12px;align-items:end;border:0;margin:0;padding:0 0 20px;min-width:0;border-bottom:1px solid #2C5A45}
+.divida .nome{grid-column:1/-1}
+.divida:has(.tirar:not([hidden])) .nome{grid-column:1/3}
+.divida .tirar{justify-self:end;width:50px}
+.conta .extra{display:block;margin-top:26px}
+.conta .quando{margin-top:26px;max-width:none;color:var(--ipe);font:800 clamp(2rem,3.6vw,2.9rem)/1.05 var(--titulo);letter-spacing:-.02em}
+.conta .quando::first-letter{text-transform:uppercase}
+.conta .resposta{margin-top:10px;max-width:none;color:#fff;font-size:1.12rem}
+.queda{display:flex;align-items:stretch;gap:3px;height:150px;margin-top:24px}
+.queda:empty,.eixo:empty{display:none}
+.queda span{flex:1 1 0;min-width:0;display:flex;flex-direction:column;justify-content:flex-end}
+.queda i{display:block;flex:none}
+.eixo{display:flex;justify-content:space-between;margin-top:8px;padding-top:8px;border-top:2px solid #5E8873;color:var(--sobre-verde);font-size:1rem}
+.aviso{display:block}
+.aviso+.aviso{margin-top:12px}

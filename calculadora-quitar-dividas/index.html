@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-429QSDNZQE"></script>
+  <script>
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-429QSDNZQE');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora para quitar dívidas: em que mês você termina</title>
+  <meta name="description" content="Coloque o que você deve, os juros e quanto consegue pagar. Veja em que mês a dívida acaba, quanto vai de juros e qual pagar primeiro. Grátis, sem cadastro.">
+  <meta property="og:title" content="Calculadora para quitar dívidas: em que mês você termina">
+  <meta property="og:description" content="Veja em que mês a dívida acaba, quanto vai de juros e qual pagar primeiro. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://cofrecerto.com.br/calculadora-quitar-dividas/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cofrecerto.com.br/marca/compartilhar.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#123F2D">
+  <link rel="canonical" href="https://cofrecerto.com.br/calculadora-quitar-dividas/">
+  <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
+  <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../site.css?v=2">
+  <link rel="stylesheet" href="../calculadora.css?v=2">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora para quitar dívidas","url":"https://cofrecerto.com.br/calculadora-quitar-dividas/","applicationCategory":"FinanceApplication","operatingSystem":"Navegador","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<nav class="idiomas" aria-label="Idioma"><ul class="faixa"><li><a href="../" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li></ul></nav>
+<script src="../idioma.js" data-raiz="../"></script>
+
+<header class="topo">
+  <div class="faixa">
+    <a href="../" aria-label="Cofre Certo, início"><img src="../imagens/logo_dark.png" alt="Cofre Certo"></a>
+    <nav aria-label="Principal">
+      <a href="#como-calcular">Como calcular</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="botao ipe menor" href="../" data-planilha="topo">Ver a planilha</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="abertura conta">
+  <div class="faixa">
+    <div>
+      <h1>Em que mês suas dívidas acabam?</h1>
+      <p>Coloque o que você deve e quanto consegue pagar. Os números abaixo são um exemplo: troque pelos seus.</p>
+      <form class="entrada" id="form" autocomplete="off">
+        <div class="pessoas" id="dividas"></div>
+        <button class="mais" type="button" id="mais">Incluir mais uma dívida</button>
+        <label class="extra">Quanto a mais você consegue pagar por mês? (R$)<input id="extra" inputmode="decimal" value="300"></label>
+      </form>
+      <p class="miudo">Sem cadastro. Os valores que você digita ficam no seu aparelho.</p>
+    </div>
+    <div class="visor">
+      <fieldset class="regra">
+        <legend>Qual pagar primeiro</legend>
+        <label><input type="radio" name="ordem" value="juro" checked>O maior juro</label>
+        <label><input type="radio" name="ordem" value="saldo">A menor dívida</label>
+      </fieldset>
+      <div role="status">
+        <p class="quando" id="quando"></p>
+        <p class="resposta" id="conta"></p>
+      </div>
+      <div class="queda" id="queda" aria-hidden="true"></div>
+      <div class="eixo" id="eixo" aria-hidden="true"></div>
+      <ul class="partes" id="partes"></ul>
+      <p class="acerto" id="acerto"></p>
+      <button class="botao ipe copiar" type="button" id="copiar">Copiar o resultado</button>
+    </div>
+  </div>
+</section>
+
+<section class="texto espaco" id="como-calcular">
+  <div class="faixa">
+    <h2>Como a conta é feita</h2>
+    <p>A calculadora repete o que acontece na vida real, um mês de cada vez, até tudo chegar a zero.</p>
+    <ol>
+      <li>Os juros do mês entram em cada dívida.</li>
+      <li>As parcelas são pagas.</li>
+      <li>O valor a mais vai todo para uma dívida só, a primeira da fila.</li>
+      <li>Quando uma dívida acaba, a parcela dela passa a ajudar a próxima. Você continua pagando o mesmo total por mês.</li>
+    </ol>
+    <h2>Qual dívida pagar primeiro</h2>
+    <p>Começar pelo <b>maior juro</b> costuma sair mais barato. É o método avalanche. Começar pela <b>menor dívida</b> costuma fazer a primeira sumir antes, o que ajuda a manter o ânimo. É o método bola de neve.</p>
+    <p>No exemplo desta página são três dívidas, que somam R$ 10.350, com R$ 790 de parcelas e R$ 300 a mais por mês:</p>
+    <table>
+      <thead><tr><th scope="col">Começando por</th><th scope="col">Primeira quitada</th><th scope="col">Tudo quitado</th><th scope="col">Juros</th></tr></thead>
+      <tbody>
+        <tr><td>Maior juro</td><td>em 14 meses</td><td>em 17 meses</td><td>R$ 7.467</td></tr>
+        <tr><td>Menor dívida</td><td>em 3 meses</td><td>em 18 meses</td><td>R$ 8.267</td></tr>
+      </tbody>
+    </table>
+    <p>Um caminho economiza R$ 800. O outro mostra resultado onze meses antes. O melhor é o que você consegue seguir até o fim.</p>
+    <h2>Quando a parcela não cobre os juros</h2>
+    <p>Uma dívida de R$ 4.200 a 12,5% ao mês gera R$ 525 de juros por mês. Com uma parcela de R$ 350, ela aumenta, mesmo com tudo pago em dia. A calculadora avisa quando isso acontece.</p>
+    <p>Nesse caso, há três saídas: pagar mais por mês, trocar por uma dívida de juros menores ou negociar um desconto. Antes de aceitar um acordo, coloque a proposta aqui e veja em que mês ela termina.</p>
+  </div>
+</section>
+
+<section class="dentro convite espaco">
+  <div class="faixa">
+    <div>
+      <h2>Para a dívida não voltar</h2>
+      <p>A planilha Cofre Certo faz esta conta com até dez dívidas e acompanha o mês inteiro: gastos, contas fixas, cartão e reserva. Assim dá para ver de onde sai o dinheiro a mais.</p>
+      <a class="botao" href="../" data-planilha="convite">Conhecer a planilha de R$ 35</a>
+    </div>
+    <a class="tela baixa" href="../imagens/v2-dividas.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem das Dívidas em tamanho grande"><img src="../imagens/v2-dividas.webp" alt="Aba Sair das Dívidas da planilha, com juros, ordem de pagamento e data prevista para quitar" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="perguntas espaco" id="perguntas">
+  <div class="faixa">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details><summary>Onde encontro os juros da minha dívida?</summary><p>No contrato, na fatura do cartão ou no aplicativo do banco. Procure a taxa ao mês. Se só houver a taxa ao ano, pergunte ao banco qual é a mensal: dividir por 12 não dá o valor certo.</p></details>
+      <details><summary>Não sei tudo o que devo. Como descubro?</summary><p>O Banco Central tem um relatório gratuito, o Registrato, com as suas dívidas em bancos e financeiras. É preciso ter conta gov.br. Dívidas de lojas, luz ou água podem não aparecer: confira direto com cada empresa.</p></details>
+      <details><summary>Existe limite para os juros do cartão?</summary><p>Sim, no rotativo e no parcelamento da fatura. A Lei 14.690, de 2023, prevê que os juros e encargos não passem do valor original da dívida: quem devia R$ 1.000 não deveria pagar mais que R$ 1.000 só de juros e encargos. A calculadora não aplica esse limite, então o resultado pode ficar acima do que o banco pode cobrar. Na dúvida, procure o banco ou o Procon.</p></details>
+      <details><summary>O resultado é exato?</summary><p>É uma estimativa. Ela supõe juros iguais todo mês, pagamentos em dia e nenhuma compra nova. Multas, tarifas e impostos ficam de fora.</p></details>
+      <details><summary>E se eu não conseguir pagar nada a mais?</summary><p>Deixe o campo em zero. A calculadora usa só as parcelas e mostra se a dívida termina assim.</p></details>
+      <details><summary>Meus valores são guardados?</summary><p>Não. O cálculo acontece no seu aparelho e os números somem quando você fecha a página. Contamos apenas as visitas e os cliques nos botões, sem os valores.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="faixa">
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <ul>
+      <li><a href="../">Planilha financeira Cofre Certo</a></li>
+      <li><a href="../calculadora-dividir-contas-da-casa/">Calculadora grátis: dividir as contas da casa</a></li>
+      <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
+    </ul>
+    <p>© 2026 Cofre Certo</p>
+  </div>
+</footer>
+
+<script src="../calculadora.js?v=1"></script>
+<script src="dividas.js?v=1"></script>
+</body>
+</html>
