@@ -12,7 +12,7 @@ Versão 3.0, dezembro de 2026. A versão 2.0 está no histórico do Git, na bran
 | Frase | **Muda** para "Veja o mês antes de ele chegar." | A anterior falava de guardar. O produto mostra |
 | Símbolo | **Muda** para a parede de doze portas | A marca e o produto contam a mesma história |
 | Letras | **Mudam** para a Archivo | Uma família só, que combina com o logotipo e alinha números |
-| Lilás | Fica, com uma função só | Antes servia para muita coisa e perdia o sentido |
+| Lilás | Fica, para mostrar dinheiro com destino ou mês em destaque | Antes servia para muita coisa e perdia o sentido |
 | Ipê (amarelo) | Fica só em comprar e preço | Antes havia vários pedidos de clique na mesma tela |
 | Cantos muito redondos | **Saem** | Porta de cofre é reta |
 
@@ -116,7 +116,7 @@ Cada cor tem um trabalho.
 | Nome | Código | Trabalho |
 |---|---|---|
 | Verde cofre | `#123F2D` | Fundos grandes, títulos e botões |
-| Lilás | `#D9CBF4` | Dinheiro já comprometido e escolha feita |
+| Lilás | `#D9CBF4` | Dinheiro já comprometido, escolha feita e mês em destaque na parede |
 | Ipê | `#F5B82E` | Só comprar e preço |
 | Lilás claro | `#F1EBFB` | Fundo de apoio |
 | Branco | `#FFFFFF` | Fundo principal |
@@ -140,6 +140,8 @@ Cada cor tem um trabalho.
 
 - Só um botão ipê por tela. Se o fundo é ipê, o botão é verde.
 - Lilás e ipê nunca viram texto sobre branco, porque somem.
+- Na parede de portas, o lilás marca o que a pessoa precisa ver no mês. No Brasil e na América Latina, são as parcelas. Nos Estados Unidos, é o mês com pagamento extra. Cada página usa um sentido só, e o texto da porta diz qual é.
+- Na planilha, em gráfico sobre fundo branco, use o lilás forte `#7A5FC0`, porque o lilás comum some.
 - Nunca branco sobre ipê.
 - Atenção e tudo certo sempre vêm com palavra ou sinal. Quem não distingue cores precisa entender.
 - Em gráfico com várias pessoas ou dívidas, use nesta ordem e com o nome ao lado: `#D9CBF4`, `#7FC4A0`, `#FFFFFF`, `#F2A58E`, `#9CC9EE`, `#A98BE8`. Sempre sobre verde fundo.
@@ -190,7 +192,7 @@ Números sempre com a mesma largura, para alinhar em coluna.
 
 ## 10. Elemento próprio: as doze portas
 
-Doze portas, uma por mês, que se enchem de lilás conforme o dinheiro fica comprometido.
+Doze portas, uma por mês, que se enchem de lilás conforme o dinheiro fica comprometido. Na edição dos Estados Unidos, enchem no mês com pagamento extra.
 
 - De ponta a ponta da tela, com 3 px entre elas.
 - 12 colunas no computador, 6 no tablet e 4 no celular.

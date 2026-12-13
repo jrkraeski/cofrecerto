@@ -72,5 +72,5 @@
   .pessoa .tirar{grid-column:1/-1;font-size:1rem;min-height:44px;text-decoration:underline;text-underline-offset:5px}
   .pessoa .tirar::after{content:" Tirar esta pessoa"}
   .convite .botao{width:100%}
-  .texto th,.texto td{padding-right:6px;font-size:1rem}
+  .texto th,.texto td{padding-right:6px;font-size:1rem;overflow-wrap:anywhere}
 }
