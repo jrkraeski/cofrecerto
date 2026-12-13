@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-429QSDNZQE"></script>
+  <script>
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-429QSDNZQE');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora para dividir as contas da casa pela renda</title>
+  <meta name="description" content="Veja quanto cada um paga nas contas da casa, pela renda ou em partes iguais, e quem acerta com quem. Grátis e sem cadastro.">
+  <meta property="og:title" content="Calculadora para dividir as contas da casa pela renda">
+  <meta property="og:description" content="Quanto cada um paga, pela renda ou em partes iguais, e quem acerta com quem. Grátis e sem cadastro.">
+  <meta property="og:url" content="https://cofrecerto.com.br/calculadora-dividir-contas-da-casa/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cofrecerto.com.br/marca/compartilhar.png">
+  <meta property="og:locale" content="pt_BR">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#123F2D">
+  <link rel="canonical" href="https://cofrecerto.com.br/calculadora-dividir-contas-da-casa/">
+  <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
+  <link rel="icon" type="image/png" href="../imagens/favicon_256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="../site.css?v=2">
+  <link rel="stylesheet" href="../calculadora.css?v=1">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora para dividir as contas da casa","url":"https://cofrecerto.com.br/calculadora-dividir-contas-da-casa/","applicationCategory":"FinanceApplication","operatingSystem":"Navegador","inLanguage":"pt-BR","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"BRL"}}</script>
+</head>
+<body>
+<a class="pular" href="#conteudo">Ir para o conteúdo</a>
+
+<nav class="idiomas" aria-label="Idioma"><ul class="faixa"><li><a href="../" lang="pt-BR" hreflang="pt-BR" aria-current="true">Português</a></li><li><a href="../es/" lang="es" hreflang="es">Español</a></li><li><a href="../en/" lang="en" hreflang="en">English</a></li></ul></nav>
+<script src="../idioma.js" data-raiz="../"></script>
+
+<header class="topo">
+  <div class="faixa">
+    <a href="../" aria-label="Cofre Certo, início"><img src="../imagens/logo_dark.png" alt="Cofre Certo"></a>
+    <nav aria-label="Principal">
+      <a href="#como-calcular">Como calcular</a>
+      <a href="#perguntas">Perguntas</a>
+    </nav>
+    <a class="botao ipe menor" href="../" data-planilha="topo">Ver a planilha</a>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="abertura conta">
+  <div class="faixa">
+    <div>
+      <h1>Quanto cada um paga nas contas da casa?</h1>
+      <p>Divida pela renda de cada um ou em partes iguais. Os números abaixo são um exemplo: troque pelos seus.</p>
+      <form class="entrada" id="form" autocomplete="off">
+        <label>Total das contas do mês (R$)<input id="total" inputmode="decimal" value="2.900"></label>
+        <div class="pessoas" id="pessoas"></div>
+        <button class="mais" type="button" id="mais">Incluir mais uma pessoa</button>
+      </form>
+      <p class="miudo">Sem cadastro. Os valores que você digita ficam no seu aparelho.</p>
+    </div>
+    <div class="visor">
+      <fieldset class="regra">
+        <legend>Como dividir</legend>
+        <label><input type="radio" name="regra" value="renda" checked>Pela renda</label>
+        <label><input type="radio" name="regra" value="igual">Partes iguais</label>
+      </fieldset>
+      <div class="barra" id="barra" aria-hidden="true"></div>
+      <ul class="partes" id="partes"></ul>
+      <p class="acerto" id="acerto" role="status"></p>
+      <button class="botao ipe copiar" type="button" id="copiar">Copiar o resultado</button>
+    </div>
+  </div>
+</section>
+
+<section class="texto espaco" id="como-calcular">
+  <div class="faixa">
+    <h2>Como dividir as contas proporcionalmente à renda</h2>
+    <p>Na divisão proporcional, cada pessoa usa a mesma fatia do próprio salário para pagar a casa. Quem ganha mais paga mais, mas o peso fica igual para todos.</p>
+    <ol>
+      <li>Some a renda de todos. Use o valor que cai na conta, já com os descontos.</li>
+      <li>Divida a renda de cada um por essa soma. Esse é o percentual da pessoa.</li>
+      <li>Multiplique o total das contas pelo percentual de cada um.</li>
+    </ol>
+    <h2>Um exemplo com R$ 2.900 de contas</h2>
+    <p>Ana recebe R$ 3.200 e Carlos recebe R$ 2.600. Juntos, são R$ 5.800, e as contas levam metade disso.</p>
+    <table>
+      <thead><tr><th scope="col">Divisão</th><th scope="col">Ana paga</th><th scope="col">Carlos paga</th></tr></thead>
+      <tbody>
+        <tr><td>Pela renda</td><td>R$ 1.600<br>50% da renda</td><td>R$ 1.300<br>50% da renda</td></tr>
+        <tr><td>Partes iguais</td><td>R$ 1.450<br>45% da renda</td><td>R$ 1.450<br>56% da renda</td></tr>
+      </tbody>
+    </table>
+    <h2>Qual divisão escolher</h2>
+    <p>Partes iguais costumam funcionar quando as rendas são parecidas, como entre amigos que dividem apartamento. Quando a diferença é grande, a divisão pela renda evita que uma pessoa fique sem dinheiro enquanto a outra tem folga.</p>
+    <p>Não existe regra certa para toda casa. O que ajuda é combinar antes quais contas entram: aluguel, luz, internet e mercado costumam entrar, e os gastos pessoais ficam com cada um.</p>
+  </div>
+</section>
+
+<section class="dentro convite espaco">
+  <div class="faixa">
+    <div>
+      <h2>Para não refazer essa conta todo mês</h2>
+      <p>A planilha Cofre Certo faz essa divisão com os gastos que vocês anotam e mostra o acerto do mês. Ela também reúne contas fixas, parcelas do cartão e dívidas.</p>
+      <a class="botao" href="../" data-planilha="convite">Conhecer a planilha de R$ 35</a>
+    </div>
+    <a class="tela baixa" href="../imagens/v2-divisao.webp" target="_blank" rel="noopener" aria-label="Abrir a imagem da Divisão em tamanho grande"><img src="../imagens/v2-divisao.webp" alt="Aba Divisão da planilha, com a parte de cada pessoa e o valor do acerto" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="perguntas espaco" id="perguntas">
+  <div class="faixa">
+    <h2>Dúvidas comuns</h2>
+    <div>
+      <details><summary>Uso o salário bruto ou o líquido?</summary><p>O líquido, que é o que entra na conta. Se a renda varia, use a média dos últimos três a seis meses.</p></details>
+      <details><summary>E se um de nós não tem renda?</summary><p>Digite zero na renda dessa pessoa. Na divisão proporcional, a parte dela também fica em zero. Cuidar da casa e dos filhos é uma contribuição que esta conta não mede.</p></details>
+      <details><summary>Para que serve o campo "Já pagou"?</summary><p>Para o acerto. Informe quanto cada um já pagou das contas da casa e a calculadora mostra quem deve transferir para quem. Se deixar em branco, ela mostra só a parte de cada um.</p></details>
+      <details><summary>Serve para quem divide apartamento?</summary><p>Serve. Dá para incluir até seis pessoas e escolher partes iguais.</p></details>
+      <details><summary>Meus valores são guardados?</summary><p>Não. O cálculo acontece no seu aparelho e os números somem quando você fecha a página. Contamos apenas as visitas e os cliques nos botões, sem os valores.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="faixa">
+    <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Guarde no lugar certo, viva sem sufoco.</p></div>
+    <ul>
+      <li><a href="../">Planilha financeira Cofre Certo</a></li>
+      <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
+    </ul>
+    <p>© 2026 Cofre Certo</p>
+  </div>
+</footer>
+
+<script src="dividir.js?v=1"></script>
+</body>
+</html>
