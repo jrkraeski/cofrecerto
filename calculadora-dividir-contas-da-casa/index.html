@@ -5,6 +5,7 @@
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-429QSDNZQE"></script>
   <script>
     window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
+    try { if (localStorage.getItem("cofreNaoContar") === "1") window["ga-disable-G-429QSDNZQE"] = true; } catch (e) {}   // aparelho marcado em /nao-contar/
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     gtag('js', new Date());

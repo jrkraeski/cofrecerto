@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <!-- Pagina interna: sem o codigo do Analytics de proposito, para a propria visita nao contar -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Não contar este aparelho — Cofre Certo</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" type="image/svg+xml" href="../marca/simbolo.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../site.css?v=3">
+  <style>
+    .aviso{width:min(640px,100% - 40px);margin-inline:auto;padding-block:clamp(48px,10vw,112px)}
+    .aviso p{margin-top:16px}.aviso .botao{margin-top:28px}
+  </style>
+</head>
+<body>
+<main class="aviso">
+  <h1 id="estado" role="status">Verificando este aparelho</h1>
+  <p id="detalhe">Se esta mensagem não mudar, o JavaScript está desligado neste navegador.</p>
+  <button class="botao" id="trocar" type="button" hidden></button>
+  <p><a href="../">Ir para o site</a></p>
+</main>
+<script>
+  // "1" = nao contar; "0" = contar de novo. A primeira abertura ja marca o aparelho.
+  const CHAVE = "cofreNaoContar", $ = id => document.getElementById(id);
+  function mostra() {
+    const fora = localStorage.getItem(CHAVE) === "1";
+    $("estado").textContent = fora ? "Este navegador não conta mais como visita" : "Este navegador conta como visita";
+    $("detalhe").textContent = fora
+      ? "Vale só para este navegador, neste aparelho. Abra esta página também nos outros que você usa. Janela anônima continua contando."
+      : "Seus acessos por aqui aparecem no Google Analytics.";
+    $("trocar").textContent = fora ? "Voltar a contar" : "Não contar este navegador";
+    $("trocar").hidden = false;
+  }
+  try {
+    if (localStorage.getItem(CHAVE) === null) localStorage.setItem(CHAVE, "1");
+    $("trocar").addEventListener("click", () => {
+      localStorage.setItem(CHAVE, localStorage.getItem(CHAVE) === "1" ? "0" : "1");
+      mostra();
+    });
+    mostra();
+  } catch (e) {
+    $("estado").textContent = "Não deu para marcar este navegador";
+    $("detalhe").textContent = "Ele está bloqueando o armazenamento do site. Seus acessos por aqui continuam contando.";
+  }
+</script>
+</body>
+</html>

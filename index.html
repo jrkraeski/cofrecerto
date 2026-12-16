@@ -7,6 +7,7 @@
     window.dataLayer = window.dataLayer || [];
     function gtag(){dataLayer.push(arguments);}
     window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
+    try { if (localStorage.getItem("cofreNaoContar") === "1") window["ga-disable-G-429QSDNZQE"] = true; } catch (e) {}   // aparelho marcado em /nao-contar/
     gtag('js', new Date());
     gtag('config', 'G-429QSDNZQE');
   </script>
@@ -75,6 +76,7 @@
       <p>O Cofre Certo é uma planilha que junta renda, contas fixas e parcelas do cartão e mostra como cada mês vai fechar, até dezembro.</p>
       <div class="acoes">
         <a class="botao ipe" href="https://pay.hotmart.com/I105294110E" data-compra="abertura">Comprar por R$ 35</a>
+        <a class="ligacao" href="calculadora-dividir-contas-da-casa/" data-calculadora="dividir-topo">Dividir as contas da casa, grátis</a>
         <a class="ligacao" href="#funcionalidades">Ver a planilha por dentro</a>
       </div>
       <p class="miudo">Para Excel e Google Planilhas. Pagamento único, 7 dias para pedir o dinheiro de volta.</p>
