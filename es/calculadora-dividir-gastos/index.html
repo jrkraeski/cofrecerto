@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <!-- Google tag (gtag.js) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-429QSDNZQE"></script>
+  <script>
+    window["ga-disable-G-429QSDNZQE"] = location.hostname !== "cofrecerto.com.br";   // testes locais nao contam como visita
+    try { if (localStorage.getItem("cofreNaoContar") === "1") window["ga-disable-G-429QSDNZQE"] = true; } catch (e) {}   // aparelho marcado em /nao-contar/
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-429QSDNZQE');
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Calculadora para dividir gastos en pareja según los ingresos</title>
+  <meta name="description" content="Calcula cuánto paga cada quien de los gastos de la casa, proporcional al ingreso o mitad y mitad, y quién le debe a quién. Gratis y sin registro.">
+  <meta property="og:title" content="Calculadora para dividir gastos en pareja según los ingresos">
+  <meta property="og:description" content="Cuánto paga cada quien, proporcional al ingreso o mitad y mitad, y quién le debe a quién. Gratis y sin registro.">
+  <meta property="og:url" content="https://cofrecerto.com.br/es/calculadora-dividir-gastos/">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="https://cofrecerto.com.br/marca/compartir-es.png">
+  <meta property="og:locale" content="es_MX">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#123F2D">
+  <link rel="canonical" href="https://cofrecerto.com.br/es/calculadora-dividir-gastos/">
+  <link rel="alternate" hreflang="pt-BR" href="https://cofrecerto.com.br/calculadora-dividir-contas-da-casa/">
+  <link rel="alternate" hreflang="es" href="https://cofrecerto.com.br/es/calculadora-dividir-gastos/">
+  <link rel="icon" type="image/svg+xml" href="../../marca/simbolo.svg">
+  <link rel="icon" type="image/png" href="../../imagens/favicon_256.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..112,400..700&display=swap">
+  <link rel="stylesheet" href="../../site.css?v=3">
+  <link rel="stylesheet" href="../../calculadora.css?v=3">
+  <style>.conta .moneda{display:block;margin-bottom:24px}.moneda select{display:block;width:100%;min-height:50px;margin-top:6px;border:2px solid var(--borda-no-verde);border-radius:var(--canto);background:var(--verde);color:#fff;font:600 1.125rem var(--letra);padding:6px 12px;cursor:pointer}.moneda select:hover{border-color:var(--lilas)}</style>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Calculadora para dividir gastos en pareja","url":"https://cofrecerto.com.br/es/calculadora-dividir-gastos/","applicationCategory":"FinanceApplication","operatingSystem":"Navegador","inLanguage":"es","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
+</head>
+<body>
+<a class="pular" href="#contenido">Ir al contenido</a>
+
+<nav class="idiomas" aria-label="Idioma"><ul class="faixa"><li><a href="../../calculadora-dividir-contas-da-casa/" lang="pt-BR" hreflang="pt-BR">Português</a></li><li><a href="./" lang="es" hreflang="es" aria-current="true">Español</a></li><li><a href="../../en/" lang="en" hreflang="en">English</a></li></ul></nav>
+<script src="../../idioma.js" data-raiz="../../"></script>
+
+<header class="topo">
+  <div class="faixa">
+    <a href="../" aria-label="Cofre Certo, inicio"><img src="../../imagens/logo_dark.png" alt="Cofre Certo"></a>
+    <nav aria-label="Principal">
+      <a href="#como-calcular">Cómo calcular</a>
+      <a href="#preguntas">Preguntas</a>
+    </nav>
+    <details class="menu"><summary>Menú</summary>
+      <ul>
+        <li><a href="#como-calcular">Cómo calcular</a></li>
+        <li><a href="#preguntas">Preguntas</a></li>
+      </ul>
+    </details>
+    <a class="botao claro menor" href="../" data-planilha="topo">Ver la plantilla</a>
+  </div>
+</header>
+<script>
+  // no celular, o menu fecha depois do toque e com a tecla Esc
+  (m => { m.addEventListener("click", e => { if (e.target.closest("a")) m.open = false; }); m.addEventListener("keydown", e => { if (e.key === "Escape") { m.open = false; m.firstElementChild.focus(); } }); })(document.querySelector(".menu"));
+</script>
+
+<main id="contenido">
+<section class="abertura conta">
+  <div class="faixa">
+    <div>
+      <h1>¿Cuánto paga cada quien de los gastos de la casa?</h1>
+      <p>Divide proporcional al ingreso de cada uno o mitad y mitad. Los números de abajo son un ejemplo: cámbialos por los tuyos.</p>
+      <form class="entrada" id="form" autocomplete="off">
+        <label class="moneda">Moneda<select id="moneda">
+          <option value="$">$ (peso o dólar)</option>
+          <option value="€">€ (euro)</option>
+          <option value="S/">S/ (sol)</option>
+          <option value="Q">Q (quetzal)</option>
+          <option value="₡">₡ (colón)</option>
+          <option value="Bs.">Bs. (boliviano)</option>
+          <option value="₲">₲ (guaraní)</option>
+          <option value="L">L (lempira)</option>
+          <option value="C$">C$ (córdoba)</option>
+          <option value="">Sin símbolo</option>
+        </select></label>
+        <label>Total de gastos del mes<input id="total" inputmode="decimal" value="18,000"></label>
+        <div class="pessoas" id="pessoas"></div>
+        <button class="mais" type="button" id="mais">Agregar otra persona</button>
+      </form>
+      <p class="miudo">Sin registro. Lo que escribes se queda en tu dispositivo.</p>
+    </div>
+    <div class="visor">
+      <fieldset class="regra">
+        <legend>Cómo dividir</legend>
+        <label><input type="radio" name="regra" value="renda" checked>Según el ingreso</label>
+        <label><input type="radio" name="regra" value="igual">Mitad y mitad</label>
+      </fieldset>
+      <div class="barra" id="barra" aria-hidden="true"></div>
+      <ul class="partes" id="partes"></ul>
+      <p class="acerto" id="acerto" role="status"></p>
+      <button class="botao claro copiar" type="button" id="copiar">Copiar el resultado</button>
+    </div>
+  </div>
+</section>
+
+<section class="texto espaco" id="como-calcular">
+  <div class="faixa">
+    <h2>Cómo dividir los gastos proporcional al ingreso</h2>
+    <p>En la división proporcional, cada persona aporta el mismo porcentaje de su ingreso para la casa. Quien gana más pone más, pero el peso es igual para los dos.</p>
+    <ol>
+      <li>Suma los ingresos de todos. Usa lo que de verdad llega a la cuenta, ya con descuentos.</li>
+      <li>Divide el ingreso de cada uno entre esa suma. Ese es su porcentaje.</li>
+      <li>Multiplica el total de gastos por el porcentaje de cada quien.</li>
+    </ol>
+    <h2>Un ejemplo con $18,000 de gastos</h2>
+    <p>Lucía gana $22,000 y Diego gana $14,000. Juntos son $36,000, y los gastos de la casa se llevan la mitad.</p>
+    <table>
+      <thead><tr><th scope="col">División</th><th scope="col">Lucía paga</th><th scope="col">Diego paga</th></tr></thead>
+      <tbody>
+        <tr><td>Según el ingreso</td><td>$11,000<br>50% de su ingreso</td><td>$7,000<br>50% de su ingreso</td></tr>
+        <tr><td>Mitad y mitad</td><td>$9,000<br>41% de su ingreso</td><td>$9,000<br>64% de su ingreso</td></tr>
+      </tbody>
+    </table>
+    <h2>¿Mitad y mitad o según el ingreso?</h2>
+    <p>Mitad y mitad suele funcionar cuando los ingresos se parecen, como entre roomies que comparten departamento. Cuando la diferencia es grande, dividir según el ingreso evita que una persona se quede sin dinero mientras la otra tiene de sobra.</p>
+    <p>No hay una regla correcta para todas las casas. Lo que ayuda es acordar antes qué gastos entran: renta, luz, internet y súper suelen entrar, y los gastos personales quedan para cada quien.</p>
+  </div>
+</section>
+
+<section class="dentro convite espaco">
+  <div class="faixa">
+    <div>
+      <h2>Para no rehacer esta cuenta cada mes</h2>
+      <p>La plantilla Cofre Certo hace esta división con los gastos que ustedes anotan y muestra quién le debe a quién a fin de mes. También junta cuentas fijas, compras a meses sin intereses y deudas.</p>
+      <a class="botao" href="../" data-planilha="convite">Conocer la plantilla de US$ 7</a>
+    </div>
+    <a class="tela baixa" href="../../imagens/es-division.webp" target="_blank" rel="noopener" aria-label="Abrir la imagen de la División en tamaño grande"><img src="../../imagens/es-division.webp" alt="Hoja División con la parte de cada persona y el monto del ajuste" loading="lazy"></a>
+  </div>
+</section>
+
+<section class="perguntas espaco" id="preguntas">
+  <div class="faixa">
+    <h2>Preguntas frecuentes</h2>
+    <div>
+      <details><summary>¿Uso el sueldo bruto o el neto?</summary><p>El neto, que es lo que llega a la cuenta. Si tu ingreso cambia cada mes, usa el promedio de los últimos tres a seis meses.</p></details>
+      <details><summary>¿Y si uno de los dos no tiene ingresos?</summary><p>Escribe cero en su ingreso. En la división proporcional, su parte también queda en cero. Cuidar la casa y a los hijos es un aporte que esta cuenta no mide.</p></details>
+      <details><summary>¿Para qué sirve el campo "Ya pagó"?</summary><p>Para el ajuste. Escribe cuánto pagó ya cada quien de los gastos de la casa y la calculadora muestra quién le transfiere a quién. Si lo dejas vacío, solo muestra la parte de cada uno.</p></details>
+      <details><summary>¿Sirve para roomies?</summary><p>Sí. Puedes agregar hasta seis personas y elegir mitad y mitad.</p></details>
+      <details><summary>¿Cómo escribo los números?</summary><p>Como en tu país: 18,000 o 18.000, y los centavos con punto o coma, como 1,250.50 o 1.250,50.</p></details>
+      <details><summary>¿Se guardan mis datos?</summary><p>No. El cálculo se hace en tu dispositivo y los números se borran al cerrar la página. Solo contamos las visitas y los clics en los botones, sin los montos.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="rodape">
+  <div class="faixa">
+    <div><img src="../../imagens/logo_dark.png" alt="Cofre Certo"><p>Mira el mes antes de que llegue.</p></div>
+    <ul>
+      <li><a href="../">Plantilla de finanzas Cofre Certo</a></li>
+      <li><a href="../../en/" lang="en" hreflang="en">English version</a></li>
+      <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
+    </ul>
+    <p>© 2026 Cofre Certo</p>
+  </div>
+</footer>
+
+<script src="gastos.js?v=1"></script>
+</body>
+</html>

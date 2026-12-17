@@ -74,6 +74,7 @@
       <p>Cofre Certo es una plantilla hecha para América Latina. Junta ingresos, cuentas fijas y compras a meses o en cuotas, y muestra cómo va a cerrar cada mes, hasta diciembre.</p>
       <div class="acoes">
         <a class="botao ipe" href="#paquete" data-compra="abertura">Ver precio: US$ 7</a>
+        <a class="ligacao" href="calculadora-dividir-gastos/" data-calculadora="dividir-topo">Dividir gastos en pareja, gratis</a>
         <a class="ligacao" href="#por-dentro">Ver la plantilla por dentro</a>
       </div>
       <p class="miudo">Para Excel y Google Sheets. Pago único, 15 días para pedir tu reembolso.</p>
@@ -127,7 +128,7 @@
       </article>
       <article class="caso">
         <div><h3>¿Quién paga cuánto, si uno gana más?</h3>
-        <p>Ustedes eligen: según el ingreso de cada uno, en partes iguales o todo junto. A fin de mes aparece quién le debe a quién.</p></div>
+        <p>Ustedes eligen: según el ingreso de cada uno, en partes iguales o todo junto. A fin de mes aparece quién le debe a quién. <a class="ligacao" href="calculadora-dividir-gastos/" data-calculadora="division">Prueba gratis la calculadora</a>.</p></div>
         <a class="tela baixa" href="../imagens/es-division.webp" target="_blank" rel="noopener" aria-label="Abrir la imagen de la División en tamaño grande"><img src="../imagens/es-division.webp" alt="Hoja División con la parte de cada persona y el monto del ajuste" loading="lazy"></a>
       </article>
       <article class="caso">
@@ -227,6 +228,7 @@
   <div class="faixa">
     <div><img src="../imagens/logo_dark.png" alt="Cofre Certo"><p>Mira el mes antes de que llegue.</p></div>
     <ul>
+      <li><a href="calculadora-dividir-gastos/" data-calculadora="rodape">Calculadora gratis: dividir gastos en pareja</a></li>
       <li><a href="../en/" lang="en" hreflang="en">English version</a></li>
       <li><a href="../" lang="pt-BR">Versão em português</a></li>
       <li><a href="mailto:jrkraeski@gmail.com">jrkraeski@gmail.com</a></li>
@@ -241,6 +243,7 @@
   const CHECKOUT_ES = "https://pay.hotmart.com/F108929843W";
   if (CHECKOUT_ES) document.querySelectorAll("[data-compra]").forEach(a => { a.href = CHECKOUT_ES; a.textContent = "Comprar por US$ 7"; a.removeAttribute("aria-disabled"); a.removeAttribute("role"); });
   document.querySelectorAll("[data-compra]").forEach(a => a.addEventListener("click", () => gtag("event", "clique_comprar", { local: a.dataset.compra, edicao: "latam" })));
+  document.querySelectorAll("[data-calculadora]").forEach(a => a.addEventListener("click", () => gtag("event", "abrir_calculadora", { qual: "dividir_gastos_es", local: a.dataset.calculadora })));
 
   // Demostración de las cuotas: [nombre, cuotas, monto de cada una, marcada al inicio]
   const COMPRAS = [["Refrigerador", 10, 1200, 1], ["Celular", 12, 750, 0], ["Tenis", 3, 450, 1], ["Viaje", 6, 1000, 0], ["Regalos", 4, 550, 0]];
